@@ -42,6 +42,8 @@ Re-render the book, then the deck. The chart becomes a slide in the position it 
 
 The practical consequence is that **a chart without `fig-alt` is invisible to the deck**. That is the same alt text the published book needs for accessibility, so the two requirements pull in the same direction.
 
+If a whole chapter has no `fig-alt` chunks, the render warns and names the chapter, along with how many cached figures it has. That warning is the only sign: the chapter's section slide still appears, but no charts sit under it. The check works per chapter, so it won't catch a single chart that's missing alt text in a chapter whose other charts have it.
+
 ## Where each part of a slide comes from
 
 | Deck element | Derived from |
