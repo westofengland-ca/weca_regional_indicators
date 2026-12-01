@@ -1,5 +1,8 @@
-pacman::p_load(tidyverse, glue, janitor, here, readODS)
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
+
+library(readODS)
 
 # RI_5E1_heat_stress_deaths
 

@@ -1,9 +1,5 @@
-library("tidyverse")
-library("here")
-library("janitor")
-library("readxl")
-library("glue")
-
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
 
 RI_2D2_bus_value_for_money <- read_excel(

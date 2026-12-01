@@ -1,10 +1,8 @@
-# libraries ---------------------
-library(tidyverse)
-library(lubridate)
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
+source(here::here("scripts", "R", "_common.R"))
+
 library(nomisdata)
-library(here)
-# pacman::p_load(tidyverse, janitor, glue, here, nomisdata, lubridate)
-source(here("scripts", "R", "_common.R"))
 
 # RI_4B2_economic_inactivity
 

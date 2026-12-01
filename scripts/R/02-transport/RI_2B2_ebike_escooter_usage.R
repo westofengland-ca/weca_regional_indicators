@@ -1,10 +1,6 @@
-library("tidyverse")
-library("here")
-library("janitor")
-library("readxl")
-library("glue")
-
-source(here("scripts", "R", "_common.R"))
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
+source(here::here("scripts", "R", "_common.R"))
 
 RI_2B2_ebike_escooter_usage <- read_excel(
   path = here("data", "raw", "MicromobilityTrips.xlsx"),

@@ -1,10 +1,5 @@
-# Load packages and source scripts
-library("tidyverse")
-library("glue")
-library("janitor")
-library("here")
-library("readxl")
-
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
 
 # Read in cvm data

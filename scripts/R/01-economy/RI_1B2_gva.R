@@ -1,12 +1,6 @@
-# pacman loads common (i.e. across the project) packages we are using
-# source(here::here) puts the scripts we are using into the correct location
-library("tidyverse")
-library("glue")
-library("janitor")
-library("here")
-library("readxl")
-library("scales")
-source(here("scripts", "R", "_common.R"))
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
+source(here::here("scripts", "R", "_common.R"))
 
 # read in data
 RI_1B2_raw_pub_prod_tbl <- read_excel(

@@ -14,10 +14,7 @@ execute:
 #| code-summary: "Load required packages and source files"
 #| include: false
 
-# Load required packages
-library(tidyverse)
-
-# Source shared helpers (theme, helpers, fact_helpers, collate_fact)
+# Common packages are loaded in scripts/R/_common.R
 source(here::here("scripts", "R", "_common.R"))
 
 # Source Priority 3 indicator scripts

@@ -1,5 +1,7 @@
-pacman::p_load(tidyverse, glue, janitor, here)
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
+
 # RI_5F4_water_catchment_health
 
 RI_5F4_water_catchment_health_path <- here::here(

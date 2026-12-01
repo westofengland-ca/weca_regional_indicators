@@ -1,5 +1,5 @@
-# Load packages and source scripts
-pacman::p_load(tidyverse, glue, janitor, here, readxl)
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
 
 # Read in data

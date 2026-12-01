@@ -1,6 +1,8 @@
-# libraries ---------------------
-pacman::p_load(tidyverse, janitor, glue, fingertipsR, here)
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
+
+library(fingertipsR)
 
 # RI_6D5_pupil_semh_needs
 # Proportion of school pupils with social, emotional and mental health needs

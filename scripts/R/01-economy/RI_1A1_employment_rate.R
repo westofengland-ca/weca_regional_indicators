@@ -1,10 +1,8 @@
-# libraries ---------------------
-library("tidyverse")
-library("janitor")
-library("here")
-library("nomisdata")
-
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
+
+library(nomisdata)
 
 # RI_1A1_employment_rate
 # This was moved from the skills priority into economy

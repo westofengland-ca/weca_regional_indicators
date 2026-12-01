@@ -181,8 +181,6 @@ pct_change <- function(new_value, old_value, as_decimal = FALSE) {
 #'
 #' @export
 summary_table <- function(data, group_var = NULL, value_var) {
-  library(dplyr)
-
   if (is.null(group_var)) {
     # Overall summary
     summary <- data %>%
@@ -248,8 +246,6 @@ safe_divide <- function(numerator, denominator) {
 #'
 #' @export
 check_missing <- function(data, threshold = 0) {
-  library(dplyr)
-
   missing_summary <- data.frame(
     column = names(data),
     n_missing = sapply(data, function(x) sum(is.na(x))),

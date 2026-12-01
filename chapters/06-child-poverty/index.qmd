@@ -19,8 +19,7 @@ This indicator summary tracks indicators related to child poverty, early years d
 #| code-summary: "Load required packages and source files"
 #| include: false
 
-library(tidyverse)
-
+# Common packages are loaded in scripts/R/_common.R
 source(here::here("scripts", "R", "_common.R"))
 
 # Sourcing indicators

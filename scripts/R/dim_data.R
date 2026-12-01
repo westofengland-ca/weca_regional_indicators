@@ -1,9 +1,4 @@
-library(tidyverse)
-library(here)
-library(janitor)
-library(readxl)
-library(glue)
-
+# Common packages are loaded in scripts/R/_common.R, which sources this file.
 
 file.exists(here("data", "common_project_data", "indicators-master.xlsx")) |>
   stopifnot()

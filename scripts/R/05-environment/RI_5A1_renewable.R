@@ -2,9 +2,12 @@
 # sites, generation and capacity by local authority
 # totals plus photovoltaics and households for RI_5A2_domestic_renewable
 
-# libraries ---------------------
-pacman::p_load(tidyverse, janitor, glue, tidyxl, readxl)
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
+
+library(tidyxl)
+
 # spreadsheet
 # https://assets.publishing.service.gov.uk/media/68da76d2c487360cc70c9e9d/Renewable_electricity_by_local_authority_2014_-_2024.xlsx
 

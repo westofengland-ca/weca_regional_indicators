@@ -22,7 +22,7 @@ The default geography includes North Somerset as part of a wider West of England
 #| echo: false
 #| warning: false
 #| message: false
-library(tidyverse)
+# Common packages are loaded in scripts/R/_common.R
 source(here::here("scripts", "R", "_common.R"))
 rv <- build_reporting_view(collate_fact())
 format_overall_summary(

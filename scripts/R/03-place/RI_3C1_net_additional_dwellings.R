@@ -1,15 +1,5 @@
-# libraries ---------------------
-pacman::p_load(tidyverse, janitor, glue, here, lubridate, readxl)
-
-# Hybrid approach: explicitly attach namespaces so Positron's language server
-# recognises all functions and stops producing "No symbol named ..." diagnostics.
-library(tidyverse)
-library(readxl)
-library(janitor)
-library(lubridate)
-library(here)
-library(glue)
-
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
 
 # ------------------------------------------------------------

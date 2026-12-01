@@ -1,6 +1,8 @@
-# libraries ---------------------
-pacman::p_load(tidyverse, janitor, glue, fingertipsR, here)
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
+
+library(fingertipsR)
 
 # RI_6D4_child_health_2yr_review
 # Child health: Percentage achieving good level of development at 2-2.5 year review

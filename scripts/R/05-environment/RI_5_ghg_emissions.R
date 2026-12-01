@@ -1,6 +1,8 @@
-# load libraries and functions ------------------------------------------------
-pacman::p_load(httr2, jsonlite, tidyverse, glue, janitor, here)
+# Common packages (tidyverse, here, janitor, readxl, glue) are loaded in
+# scripts/R/_common.R. Only script-specific packages are loaded here.
 source(here::here("scripts", "R", "_common.R"))
+
+library(httr2)
 
 # Get the data from the open data portal using httr2 and the ODS API ----------
 RI_5_base_url <- "https://opendata.westofengland-ca.gov.uk/api/explore/v2.1/catalog/datasets"
