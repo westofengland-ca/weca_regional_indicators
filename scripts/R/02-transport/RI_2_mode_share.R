@@ -38,12 +38,14 @@ RI_2_plot <-
   ggplot(aes(x = period_start, y = value, fill = mode_type)) +
   geom_col(position = "stack") +
   labs(
-    title = "Active Travel and Public Transport Mode Share in the West of England",
-    subtitle = "DfT: National Travel Survey",
+    title = "Mode share in the West of England",
+    subtitle = "% of trips per person, DfT National Travel Survey",
     x = "Two year period start",
-    y = "%",
+    y = NULL,
     fill = "Mode"
   ) +
+  # Values are proportions (0-1); label them as percentages.
+  scale_y_continuous(labels = scales::label_percent()) +
   scale_fill_manual(values = mode_colours_named) +
   theme_weca() +
   theme(axis.title.y = element_text(angle = 0, vjust = 0.5))
