@@ -117,6 +117,13 @@ This indicator uses bus data from DfT which allows comparisons with trends in ot
 #| label: RI_2A1_bus_rail_trips_plot
 #| eval: true
 #| code-summary: "RI_2A1_bus_rail_trips analysis"
+#| fig-alt: |
+#|   Grouped bar chart of public transport trips per person per year in the
+#|   West of England, by financial year end from 2010 to 2025, with bars for
+#|   all public transport, bus and rail. Total trips rose from about 66 in 2010
+#|   to a peak of about 86 in 2019, with bus making up roughly two thirds.
+#|   Trips collapsed to about 22 in 2021 during the pandemic and have since
+#|   recovered to about 77 in 2025, still below the pre-pandemic peak.
 
 # name of the plot object you created in the script for this indicator
 RI_2A1_plot
@@ -152,6 +159,12 @@ Bus satisfaction is measured by surveys carried out by Transport Focus on buses 
 #| label: RI_2A2_pt_satisfaction_plot
 #| eval: true
 #| code-summary: "RI_2A2_pt-satisfaction analysis"
+#| fig-alt: |
+#|   Grouped bar chart of the percentage of bus users satisfied, comparing
+#|   England with the West of England for 2023, 2024 and 2025. Satisfaction
+#|   rose in both areas, from about 77% to 82% in the West of England and from
+#|   about 80% to 85% in England. The West of England stays two to three
+#|   points below the national figure in every year.
 
 # name of the plot object you created in the script for this indicator
 RI_2A2_plot
@@ -190,6 +203,14 @@ This is measured in surveys to fare-paying customers carried out by Transport Fo
 #| label: RI_2D2_bus_value_for_money_plot
 #| eval: true
 #| code-summary: "RI_2D2_bus_value_for_money analysis"
+#| fig-alt: |
+#|   Grouped bar chart of the percentage of fare-paying bus users satisfied
+#|   with value for money for 2023, 2024 and 2025, with bars for Bath and North
+#|   East Somerset, Bristol, North Somerset, South Gloucestershire, the West of
+#|   England and England. The West of England rose from about 55% to 60% in
+#|   2024, then fell to about 49% in 2025. England is highest in 2024 and 2025,
+#|   North Somerset is highest among the local authorities, and Bristol is
+#|   lowest in 2025 at about 43%.
 
 # name of the plot object you created in the script for this indicator
 RI_2D2_plot
@@ -229,6 +250,13 @@ Higher active travel participation (when people switch from car travel) is a key
 #| label: RI_2B1_walk_cycle_rate_plot
 #| eval: true
 #| code-summary: "RI_2B1_walk_cycle_rate analysis"
+#| fig-alt: |
+#|   Grouped bar chart of the percentage of adults walking or cycling for
+#|   transport at least twice in the past 28 days, by year from 2016 to 2025,
+#|   with bars for combined active travel, cycling and walking. Walking runs
+#|   at about 36 to 40% and cycling at about 10 to 14%. Both dipped in 2020
+#|   and 2021, recovered by 2023, and have edged down since. Combined active
+#|   travel has not returned to its 2019 peak of about 53%.
 
 # name of the plot object you created in the script for this indicator
 RI_2B1_plot
@@ -266,6 +294,13 @@ Satisfaction with cycle routes and facilities may be influenced by the quality o
 #| label: RI_2B3_active_travel_satisfaction_plot
 #| eval: true
 #| code-summary: "RI_2B3_active_travel_satisfaction analysis"
+#| fig-alt: |
+#|   Grouped bar chart of the percentage of people satisfied with active
+#|   travel, by year from 2016 to 2025, with bars for the combined measure,
+#|   cycle routes and facilities, and pavements and footpaths. Satisfaction
+#|   with walking has generally been higher than with cycling. All three
+#|   measures have drifted down from about 56 to 59% in 2016 to about 53% in
+#|   2025.
 
 # name of the plot object you created in the script for this indicator
 RI_2B3_plot
@@ -287,7 +322,7 @@ indicator_fact_tbl |>
     "RI_2B2_ebike_escooter_usage",
     dim_tbl = core_dim_data_tbl,
     title = "E-bike and E-scooter Usage",
-    subtitle = "Operated by Voi (Oct 24 - Aug 23), Tier (Sept 23- Aug 24), Dott (Sept 24 - present) ",
+    subtitle = "Operated by Voi (Oct 20 - Aug 23), Tier (Sept 23 - Aug 24), Dott (Sept 24 - present)",
     polarity = indicator_polarity[["RI_2B2_ebike_escooter_usage"]]
   )
 ```
@@ -301,6 +336,13 @@ E-bike hire and e-scooter hire give people more options for how they travel. The
 #| label: RI_2B2_ebike_escooter_usage_plot
 #| eval: true
 #| code-summary: "RI_2B2_ebike_escooter_usage analysis"
+#| fig-alt: |
+#|   Grouped bar chart of annual e-hire trips by year from 2020 to 2025, with
+#|   bars for total e-hire, e-scooter and e-bike trips. Trips grew from almost
+#|   none in 2020 to a peak of about 4.9 million in 2022, all by e-scooter.
+#|   They have since fallen to about 3.3 million. E-bike hire began in 2023
+#|   and reached about 0.8 million trips by 2025, partly offsetting lower
+#|   e-scooter use.
 
 # name of the plot object you created in the script for this indicator
 RI_2B2_plot
@@ -338,6 +380,14 @@ Connectivity may change due to changes in public transport service timetables, n
 #| label: RI_2C1_pt_connectivity_score_plot
 #| eval: true
 #| code-summary: "RI_2C1_pt_connectivity_score analysis"
+#| fig-alt: |
+#|   Grouped bar chart of the public transport connectivity score for Bath and
+#|   North East Somerset, Bristol, North Somerset, South Gloucestershire and
+#|   the West of England, for 2019 and each year from 2022 to 2025. There is
+#|   no data for 2020 and 2021. Bristol scores highest, at about 8,000 to
+#|   8,800, and North Somerset lowest, at about 4,000 to 4,500. Every area fell
+#|   between 2019 and 2022 and has been broadly flat since, with the West of
+#|   England at about 6,500.
 
 # name of the plot object you created in the script for this indicator
 RI_2C1_plot
@@ -378,6 +428,13 @@ This indicator can be improved by increasing housing density in areas of good co
 #| label: RI_2C2_pop_30min_employment_plot
 #| eval: true
 #| code-summary: "RI_2C2_pop_30min_employment analysis"
+#| fig-alt: |
+#|   Grouped bar chart of the percentage of the West of England population
+#|   able to reach a major employment site by bus, train, walking or cycling,
+#|   with bars for within 15 minutes and within 30 minutes. It covers 2019 and
+#|   each year from 2022 to 2025, with no data for 2020 and 2021. About 44%
+#|   can reach a site within 15 minutes. The share within 30 minutes has
+#|   slipped slightly, from about 71% in 2019 to about 68% in 2025.
 
 # name of the plot object you created in the script for this indicator
 RI_2C2_plot
@@ -417,6 +474,14 @@ While mode share does not always correlate exactly with total trip numbers/milea
 #| label: RI_2_mode_share_plot
 #| eval: true
 #| code-summary: "RI_2_mode_share analysis"
+#| fig-alt: |
+#|   Stacked bar chart of the share of trips by mode in the West of England,
+#|   with each bar covering a two-year period starting from 2014 to 2018 and
+#|   then 2023. The modes are walking, rail, other, cycling, car and bus.
+#|   Car makes up about 60 to 65% of trips in 2014 to 2018, with walking at
+#|   about 22 to 27%. The 2023 bar shows walking rising to about 39% and car
+#|   falling to about 51%. The chapter text questions whether this shift is
+#|   reliable.
 
 # name of the plot object you created in the script for this indicator
 RI_2_plot

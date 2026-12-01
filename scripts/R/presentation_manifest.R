@@ -205,6 +205,26 @@ build_slide_manifest <- function(root = .repo_root()) {
       subtitle = parsed$subtitle
     )
 
+    if (!nrow(parsed$charts)) {
+      # A chapter with no `fig-alt` chunks would otherwise vanish from the deck
+      # without a trace. Say so, and point at the cached figures if there are any.
+      n_png <- length(list.files(freeze_dir, pattern = "\\.png$"))
+      warning(
+        rel,
+        " has no chart chunks (none carry `fig-alt:`), so it gets no chart ",
+        "slides.",
+        if (n_png) {
+          paste0(
+            " Its freeze cache holds ",
+            n_png,
+            " figure(s): add `fig-alt` to those chunks to include them."
+          )
+        },
+        call. = FALSE,
+        immediate. = TRUE
+      )
+    }
+
     if (nrow(parsed$charts)) {
       # Glob rather than assume `-1.png`, so a chunk emitting several figures
       # still contributes one slide per figure.

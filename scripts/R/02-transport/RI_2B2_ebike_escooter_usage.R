@@ -46,10 +46,13 @@ RI_2B2_plot <-
   geom_col(position = "dodge") +
   labs(
     title = "e-scooter and e-bike hire patronage",
-    subtitle = "Operated by Voi (Oct 22 - Aug 23), Tier (Sept 23- Aug 24), Dott (Sept 24 - present)",
+    subtitle = "Operated by Voi (Oct 20 - Aug 23), Tier (Sept 23 - Aug 24),\nDott (Sept 24 - present)",
     x = "Year",
     y = "Trips",
     fill = "Mode"
+  ) +
+  scale_y_continuous(
+    labels = scales::label_number(scale = 1e-6, suffix = "m", accuracy = 1)
   ) +
   scale_fill_manual(values = ehire_colours_named) +
   theme_weca() +
