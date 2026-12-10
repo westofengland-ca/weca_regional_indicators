@@ -1,7 +1,7 @@
 # DIM loader -----------------------------------------------------------------
 #
 # load_dim() reads the DIM store into one tibble in the shape the report
-# has always used (formerly read from indicators-master.xlsx): one row per
+# has always used: one row per
 # record, every schema field as a column, plus
 #   include              = status == "adopted"
 #   priority             = "Priority n"

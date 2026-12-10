@@ -11,8 +11,8 @@ the list of indicators with ambiguous or wrong units still to resolve.
 
 ## 1. Where units come from
 
-`units` is a plain string per indicator in
-`data/common_project_data/indicators-master.xlsx` (e.g. `"%"`, `"kt CO2e"`,
+`units` is a plain string per indicator in its DIM record,
+`data/dim/indicators/{indicator_id}.yml` (e.g. `"%"`, `"kt CO2e"`,
 `"GBP"`). It's pulled in via `get_dim_priority()` / `get_dim_all()` in
 `scripts/R/dim_data.R:21-51` and joined onto the reporting view. The **latest
 value** column in every summary table just shows this string as-is next to
@@ -29,7 +29,7 @@ pct_change = (latest_value / previous_value - 1) * 100
 
 But that's only actually used for non-percentage indicators. In
 `format_overall_summary()`, the code branches on the indicator's declared
-`unit_type` (`data/common_project_data/indicators-master.xlsx`, joined in via
+`unit_type` (from the DIM record in `data/dim/indicators/`, joined in via
 `get_dim_priority()` / `get_dim_all()`):
 
 ```r
@@ -81,7 +81,7 @@ else ` <units>` (`4,410 kt CO2e`).
 
 `.change_colour()` (`scripts/R/summary_tables.R:56-66`) only cares about the
 sign of `change_raw` and the indicator's `polarity` (+1 = up is good, -1 = up
-is bad, from indicators-master.xlsx) — it doesn't care whether the underlying
+is bad, from the DIM record) — it doesn't care whether the underlying
 number was ppt or %.
 
 ## Both summary tables share one code path

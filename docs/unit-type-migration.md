@@ -2,6 +2,10 @@
 
 **Written:** 2026-07-31
 
+> **Note (2026-12-10):** the master sheet referred to below has been replaced by
+> one YAML record per indicator in `data/dim/indicators/` (ADR-0001). Edit
+> `unit_type` and `units` there; `scripts/R/validate_dim.R` checks them.
+
 Background reading: [`summary-table-units.md`](summary-table-units.md) explains
 how units drive the change column (percentage points vs. relative per cent).
 
