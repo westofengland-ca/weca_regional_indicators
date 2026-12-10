@@ -1,0 +1,195 @@
+# JSON Schema for a DIM record (one indicator), written in YAML.
+#
+# The single definition of DIM fields (ADR-0005). Used by:
+#   - Positron/VS Code, for autocomplete and inline errors while editing
+#   - the R checker (check_dim), via jsonvalidate
+#   - the generated field reference in docs/
+#
+# Property order is the order fields are written in each record file.
+# Vocabulary: CONTEXT.md.
+
+$schema: "http://json-schema.org/draft-07/schema#"
+title: DIM record
+description: Descriptive metadata for one regional indicator.
+type: object
+additionalProperties: false
+
+# Always required, whatever the status.
+required:
+  - indicator_id
+  - status
+  - priority
+  - owner
+  - indicator_summary
+
+properties:
+  indicator_id:
+    type: string
+    pattern: "^RI_[1-6]([A-Z][0-9]+)?_[a-z0-9_]+$"
+    description: >-
+      Permanent identifier, e.g. RI_1A1_employment_rate. The digit after RI_
+      is the priority. Must match the file name. Fixed once the indicator has
+      a FACT file: to rename, retire this record and create a new one.
+  status:
+    type: string
+    enum: [proposed, adopted, retired]
+    description: >-
+      Editorial status. proposed = under consideration; adopted = in the
+      report; retired = dropped but kept for history. Whether an indicator is
+      implemented is derived from its FACT file, never recorded here.
+  priority:
+    type: integer
+    minimum: 1
+    maximum: 6
+    description: >-
+      Regional priority number (1-6). Descriptions are held in
+      lookups/priorities.csv.
+  owner:
+    type: string
+    pattern: "^[A-Z]{2,3}$"
+    description: Initials of the analyst responsible for this indicator.
+  outcome_area:
+    type: string
+    description: The growth strategy outcome this indicator evidences.
+  indicator_summary:
+    type: string
+    minLength: 1
+    description: Short display name, shown in summary tables.
+  indicator_definition:
+    type: string
+    description: What the indicator measures, in a sentence or two.
+  polarity:
+    type: integer
+    enum: [-1, 0, 1]
+    description: >-
+      Whether an increase is good (1), bad (-1) or neutral (0). Drives the
+      arrow colour in summary tables.
+  units:
+    type: string
+    description: >-
+      Display units, e.g. "%", "£m", "kilotonnes CO2e". A single measure:
+      adopted indicators may not use TBC, "and" or a comma.
+  unit_type:
+    type: string
+    enum: [percent, count, currency, rate, index, score, ratio]
+    description: >-
+      Kind of quantity. Controls number formatting and whether change is
+      shown in percentage points (see docs/summary-table-units.md).
+  order_within_priority:
+    type: integer
+    minimum: 1
+    description: Row order within the priority's summary table. Unique per priority.
+  numerator_description:
+    type: string
+    description: What is counted in the numerator.
+  denominator_description:
+    type: string
+    description: What the numerator is divided by, if anything.
+  baseline_year:
+    type: integer
+    minimum: 1900
+    maximum: 2100
+    description: Year that targets or indices are measured from.
+  data_source_name:
+    type: string
+    description: Publisher and dataset, e.g. "ONS Labour Force Survey".
+  dataset_table_id:
+    type: string
+    description: Table or dataset identifier within the source.
+  data_source_link:
+    type: string
+    description: URL of the source dataset.
+  source_geography:
+    type: string
+    enum: [LA, UA, MCA, "ITL2/3", Catchment Area, Resilience Forum Area, Other]
+    description: Geography the source publishes at.
+  geographic_aggregation_method:
+    type: string
+    enum: [Sum, Area-weighted, Not applicable]
+    description: How source geographies are combined into the West of England figure.
+  frequency:
+    type: string
+    enum: [Monthly, Quarterly, Annual, Biennial, Ad hoc]
+    description: How often the source publishes.
+  latest_available_period:
+    type: string
+    description: >-
+      Latest period the source covers, as free text. For implemented
+      indicators the FACT file is authoritative; candidate for removal.
+  expected_next_release:
+    type: string
+    description: When the source next publishes, as free text (e.g. "April").
+  lag_months:
+    type: integer
+    minimum: 0
+    description: Months between the end of a period and its publication.
+  breakdowns_required:
+    type: string
+    description: >-
+      Breakdowns wanted (e.g. by sector). Descriptive only: breakdowns are not
+      modelled (ADR-0006).
+  comparators:
+    type: string
+    description: Comparisons wanted (e.g. previous year, England). Descriptive only.
+  target_ambition:
+    type: string
+    description: Any stated target, e.g. "15% growth over 10 years".
+  suggested_visualisation:
+    type: string
+    description: How the indicator should be charted.
+  data_availability:
+    type: string
+    enum: [available, in development, gap]
+    description: >-
+      Whether a usable source exists. Describes the source, not the
+      editorial status.
+  confidence_quality_rating:
+    type: string
+    enum: [Low, Medium, High]
+    description: Confidence in the data's quality at West of England level.
+  known_limitations:
+    type: string
+    description: Caveats a reader should know.
+  integrated_settlement:
+    type: string
+    description: Whether the indicator is part of the Integrated Settlement outcomes framework.
+  local_authority_mhclg:
+    type: string
+    description: Whether, and how, the indicator appears in the MHCLG local authority set.
+  framework_alignment:
+    type: string
+    description: Other frameworks the indicator aligns with.
+  analysis:
+    type: string
+    description: Link to supporting analysis.
+  notes:
+    type: string
+    description: Free-text notes.
+  other:
+    type: string
+    description: Other related frameworks or references.
+
+# Adopted records must carry everything the report renders.
+if:
+  properties:
+    status:
+      const: adopted
+then:
+  required:
+    - units
+    - unit_type
+    - polarity
+    - order_within_priority
+  properties:
+    units:
+      pattern: "^(?!TBC$)(?!.*\\band\\b)[^,]+$"
+
+# Not enforced by the schema: the R checker reports these as warnings when
+# missing from an adopted record. Promote a field to an error by moving it
+# into then.required above once every adopted record has it.
+x-warn-if-missing-when-adopted:
+  - indicator_definition
+  - data_source_name
+  - source_geography
+  - frequency
+  - data_availability
