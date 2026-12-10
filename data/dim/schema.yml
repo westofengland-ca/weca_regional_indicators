@@ -101,7 +101,7 @@ properties:
     description: URL of the source dataset.
   source_geography:
     type: string
-    enum: [LA, UA, MCA, Other]
+    enum: [LA, UA, MCA, "ITL2/3", Catchment Area, Resilience Forum Area, Other]
     description: Geography the source publishes at.
   geographic_aggregation_method:
     type: string
