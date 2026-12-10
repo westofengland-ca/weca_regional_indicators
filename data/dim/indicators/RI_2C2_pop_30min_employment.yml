@@ -11,7 +11,7 @@ indicator_definition: '% of population within 30 minutes of employment zone (500
 polarity: 1
 units: '%'
 unit_type: percent
-order_within_priority: 8
+order_within_priority: 9
 numerator_description: Population within 30 minutes
 denominator_description: Total population
 data_source_name: WECA Connectivity Model

@@ -9,7 +9,7 @@ indicator_definition: '% of trips per person per year travelled by active travel
 polarity: 1
 units: '%'
 unit_type: percent
-order_within_priority: 10
+order_within_priority: 11
 numerator_description: Average trips per person travelled by active travel and public
   transport
 denominator_description: Average trips per person by all modes

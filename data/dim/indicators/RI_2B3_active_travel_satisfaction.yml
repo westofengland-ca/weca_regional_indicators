@@ -9,7 +9,7 @@ indicator_definition: Average % of survey respondents satisfied with walking and
 polarity: 1
 units: '%'
 unit_type: percent
-order_within_priority: 5
+order_within_priority: 6
 numerator_description: Satisfied people
 denominator_description: All people (all survey respondents)
 data_source_name: Sustrans (potential)

@@ -10,7 +10,7 @@ indicator_definition: Connectivity score by public transport to reach all amenit
 polarity: 1
 units: Score
 unit_type: score
-order_within_priority: 7
+order_within_priority: 8
 numerator_description: Score based on journey times to amenities
 data_source_name: WECA Connectivity Model
 frequency: Annual

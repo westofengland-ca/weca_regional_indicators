@@ -9,7 +9,7 @@ indicator_summary: Number of new development sites achieving target connectivity
 polarity: 1
 units: Number
 unit_type: count
-order_within_priority: 9
+order_within_priority: 10
 numerator_description: Sites achieving target scores
 denominator_description: Total key development sites
 data_source_name: WECA Connectivity Model

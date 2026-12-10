@@ -10,7 +10,7 @@ indicator_definition: '% of bus passengers satisfied with value for money for th
 polarity: 1
 units: '%'
 unit_type: percent
-order_within_priority: 3
+order_within_priority: 4
 numerator_description: Satisfied bus users
 denominator_description: Total bus users surveyed
 data_source_name: Transport Focus
