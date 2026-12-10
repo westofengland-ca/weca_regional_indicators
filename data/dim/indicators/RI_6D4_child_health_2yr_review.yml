@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_6D4_child_health_2yr_review
 status: adopted
 priority: 6

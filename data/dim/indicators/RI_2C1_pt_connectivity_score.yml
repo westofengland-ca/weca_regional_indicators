@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_2C1_pt_connectivity_score
 status: adopted
 priority: 2

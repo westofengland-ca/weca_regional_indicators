@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_3D1_planning_on_time
 status: adopted
 priority: 3

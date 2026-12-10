@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_5F4_water_catchment_health
 status: adopted
 priority: 5

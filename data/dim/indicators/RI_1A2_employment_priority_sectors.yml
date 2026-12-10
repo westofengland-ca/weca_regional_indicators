@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_1A2_employment_priority_sectors
 status: adopted
 priority: 1

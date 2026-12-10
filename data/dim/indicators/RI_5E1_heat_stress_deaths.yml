@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_5E1_heat_stress_deaths
 status: adopted
 priority: 5

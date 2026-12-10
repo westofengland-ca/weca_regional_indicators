@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_6D5_pupil_semh_needs
 status: adopted
 priority: 6

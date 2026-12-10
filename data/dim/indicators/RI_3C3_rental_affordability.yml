@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_3C3_rental_affordability
 status: adopted
 priority: 3

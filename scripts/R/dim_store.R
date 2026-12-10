@@ -44,7 +44,12 @@ dim_record_validator <- function(schema_path = dim_schema_path()) {
 #' Write one DIM record as UTF-8 YAML, named by its indicator ID
 write_dim_record <- function(record, dir) {
   path <- file.path(dir, paste0(record$indicator_id, ".yml"))
-  write_utf8_lf(yaml::as.yaml(record, line.sep = "\n"), path)
+  # The first line points editors (Red Hat YAML extension) at the schema,
+  # giving autocomplete and inline errors. Copying a record keeps it.
+  write_utf8_lf(c(
+    "# yaml-language-server: $schema=../schema.yml",
+    yaml::as.yaml(record, line.sep = "\n")
+  ), path)
 }
 
 #' Write text as UTF-8 with LF line endings, whatever the platform

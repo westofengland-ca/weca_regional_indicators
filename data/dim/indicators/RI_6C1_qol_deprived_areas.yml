@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_6C1_qol_deprived_areas
 status: proposed
 priority: 6

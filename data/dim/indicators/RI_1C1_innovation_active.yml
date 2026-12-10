@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_1C1_innovation_active
 status: proposed
 priority: 1

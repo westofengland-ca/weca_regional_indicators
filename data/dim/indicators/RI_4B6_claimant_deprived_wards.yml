@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_4B6_claimant_deprived_wards
 status: proposed
 priority: 4

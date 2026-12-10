@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_1E2_population_change
 status: adopted
 priority: 1

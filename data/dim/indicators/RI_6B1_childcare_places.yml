@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_6B1_childcare_places
 status: adopted
 priority: 6

@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_5F2_species_richness
 status: proposed
 priority: 5
