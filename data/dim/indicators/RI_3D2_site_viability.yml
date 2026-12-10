@@ -1,0 +1,12 @@
+indicator_id: RI_3D2_site_viability
+status: proposed
+priority: 3
+owner: CJ
+outcome_area: Reduce barriers to delivering housing and commercial developments
+indicator_summary: Data point around viability of sites
+polarity: 1
+order_within_priority: 9
+suggested_visualisation: TBC — gap indicator. Visualisation to be determined once
+  metric defined.
+data_availability: gap
+notes: GAP

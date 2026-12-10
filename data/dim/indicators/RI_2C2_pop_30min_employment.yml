@@ -1,0 +1,24 @@
+indicator_id: RI_2C2_pop_30min_employment
+status: adopted
+priority: 2
+owner: HB
+outcome_area: Increase connectivity and access to employment, education, health and
+  services
+indicator_summary: Proportion of population within 30 minutes of core employment zone
+  by public transport or active travel
+indicator_definition: '% of population within 30 minutes of employment zone (5000+)
+  by public transport or active travel'
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 8
+numerator_description: Population within 30 minutes
+denominator_description: Total population
+data_source_name: WECA Connectivity Model
+frequency: Annual
+expected_next_release: May
+lag_months: 1
+suggested_visualisation: Line chart of % population within threshold over time. Consider
+  small multiple by mode (PT vs active travel).
+data_availability: available
+notes: 'Data source: WECA Connectivity Model'

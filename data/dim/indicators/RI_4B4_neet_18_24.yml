@@ -1,0 +1,17 @@
+indicator_id: RI_4B4_neet_18_24
+status: adopted
+priority: 4
+owner: MJ
+outcome_area: Reduce employment inequalities for target groups
+indicator_summary: Proportion of residents aged 18-24 not in employment, education
+  or training (NEETs), inc not known
+polarity: -1
+units: '%'
+unit_type: percent
+order_within_priority: 4
+suggested_visualisation: Line chart of estimated % over time (downward = good). Flag
+  as estimate in chart subtitle. England comparator.
+data_availability: in development
+known_limitations: Only public data for 16-17; 16-24 must be estimated
+local_authority_mhclg: Yes - inverse
+notes: Only public data available is for 16-17 year olds, can only estimate 16-24

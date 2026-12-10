@@ -1,0 +1,21 @@
+indicator_id: RI_4A1_no_qualifications
+status: adopted
+priority: 4
+owner: MJ
+outcome_area: Improve educational outcomes and skills for life, further learning,
+  good work and progression. Focussing on priority growth sectors and target groups.
+indicator_summary: Proportion of residents (aged 16-64) with no qualifications
+polarity: -1
+units: '%'
+unit_type: percent
+order_within_priority: 1
+numerator_description: Residents with no qualifications
+denominator_description: Residents aged 16-64
+data_source_name: APS (ONS)
+frequency: Annual
+expected_next_release: April
+lag_months: 4
+suggested_visualisation: Line chart of % over time (downward = good) with England
+  comparator. Highlight YoY percentage point change.
+data_availability: available
+notes: 'Data source: APS (ONS)'

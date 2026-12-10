@@ -1,0 +1,29 @@
+indicator_id: RI_1D2_nondom_property_stock
+status: proposed
+priority: 1
+owner: SN
+outcome_area: Deliver more energy infrastructure, digital infrastructure and workspaces
+indicator_summary: Stock of non-domestic properties including business and floor-space
+indicator_definition: An estimate of the total number of business properties in the
+  region.
+polarity: 1
+units: Number
+unit_type: count
+order_within_priority: 7
+numerator_description: Total business properties
+data_source_name: Valuation Office Agency
+dataset_table_id: 'Either: Non-domestic rating: business floorspace or Non-domestic
+  rating: stock of properties'
+data_source_link: https://www.gov.uk/government/organisations/valuation-office-agency/about/statistics
+source_geography: LA
+geographic_aggregation_method: Sum
+frequency: Ad hoc
+latest_available_period: '2026-02-01'
+expected_next_release: '?'
+breakdowns_required: By building type (office, industrial, leisure, other)
+comparators: Previous years
+suggested_visualisation: Stacked bar chart by sector over time showing total stock.
+  Line overlay for net change YoY.
+data_availability: in development
+notes: TBC. Valuation Office Agency data. We might need to consider the pipeline,
+  although this is problematic as it's easier to measure existing floorspace.

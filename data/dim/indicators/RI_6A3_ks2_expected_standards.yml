@@ -1,0 +1,25 @@
+indicator_id: RI_6A3_ks2_expected_standards
+status: adopted
+priority: 6
+owner: MJ
+outcome_area: Improve life chances for children living in poverty
+indicator_summary: Educational attainment of children
+indicator_definition: Proportion of pupils meeting expected standards of reading /
+  writing / maths at KS2 for state schools, local authority maintained schools and
+  academies
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 8
+numerator_description: Pupils meeting KS2 expected standards
+denominator_description: Total KS2 pupils
+data_source_name: DfE
+source_geography: LA
+frequency: Annual
+expected_next_release: December
+lag_months: 3
+suggested_visualisation: Line chart of % over time by LA. Include England comparator.
+  Grouped bar by LA.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: 'Data source: DfE, Available at Local Authority level'

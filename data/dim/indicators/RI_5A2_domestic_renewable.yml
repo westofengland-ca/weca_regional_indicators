@@ -1,0 +1,31 @@
+indicator_id: RI_5A2_domestic_renewable
+status: adopted
+priority: 5
+owner: SC
+outcome_area: Increase clean energy generation, infrastructure, green innovation and
+  skills
+indicator_summary: Domestically generated renewable electricity
+indicator_definition: The sum of the number of PV sites for WECA LEP Uas divided by
+  the sum of households in the same Uas. Both values are in the spreadsheet data source.
+polarity: 1
+units: Sites per household for solar PV
+unit_type: rate
+order_within_priority: 9
+numerator_description: PV sites
+denominator_description: Households
+data_source_name: DESNZ
+dataset_table_id: LA sheets latest year
+data_source_link: https://assets.publishing.service.gov.uk/media/68da76d2c487360cc70c9e9d/Renewable_electricity_by_local_authority_2014_-_2024.xlsx
+source_geography: UA
+geographic_aggregation_method: Not applicable
+frequency: Annual
+latest_available_period: '2024'
+lag_months: 12
+breakdowns_required: none
+comparators: previous year
+suggested_visualisation: Line chart of sites per household over time. Bar chart by
+  UA. Annotate growth rate.
+data_availability: available
+confidence_quality_rating: High
+known_limitations: Capacity only
+notes: 'Data source: DESNZ'

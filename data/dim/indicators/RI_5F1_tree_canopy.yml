@@ -1,0 +1,25 @@
+indicator_id: RI_5F1_tree_canopy
+status: adopted
+priority: 5
+owner: SC
+outcome_area: Increase nature recovery
+indicator_summary: Tree canopy
+indicator_definition: The total number of hectares covered by the National Forest
+  Inventory dataset plus the Trees Outside Woodlands dataset.
+polarity: 1
+units: Hectares
+unit_type: count
+order_within_priority: 7
+numerator_description: Tree canopy area
+data_source_name: National Forest Inventory
+frequency: Ad hoc
+lag_months: 24
+breakdowns_required: NFI and trees outside woodland
+comparators: previous year
+suggested_visualisation: Bar chart of total hectares over time. Slow-changing, so
+  annotate net change. Consider small multiple by woodland type.
+data_availability: available
+confidence_quality_rating: Medium
+analysis: https://github.com/stevecrawshaw/mca-data/blob/main/nfi-regional-indicator.sql
+notes: 'Data source: National Forest Inventory + Trees outside woodland - need to
+  add trees outside woodland to the analysis'

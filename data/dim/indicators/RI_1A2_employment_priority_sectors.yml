@@ -1,0 +1,31 @@
+indicator_id: RI_1A2_employment_priority_sectors
+status: adopted
+priority: 1
+owner: SN
+outcome_area: More good jobs in priority growth sectors and/or growth zone locations
+indicator_summary: Employment level and growth for priority sectors
+indicator_definition: Total number of employees by priority sector.
+polarity: 1
+units: Number
+unit_type: count
+order_within_priority: 4
+numerator_description: Employees in priority sectors
+data_source_name: BRES
+dataset_table_id: 'Business Register and Employment Survey : open access'
+data_source_link: https://www.nomisweb.co.uk/query/construct/summary.asp?mode=construct&version=0&dataset=189
+source_geography: MCA
+geographic_aggregation_method: Not applicable
+frequency: Annual
+latest_available_period: '2024'
+expected_next_release: October
+lag_months: 10
+breakdowns_required: By sector
+comparators: Previous year
+target_ambition: 15% growth over 10 years
+suggested_visualisation: Grouped bar chart with employment levels across sectors each
+  year with bars grouped by sector.
+data_availability: available
+confidence_quality_rating: Medium
+known_limitations: The data for priority sectors goes down to very low SIC (industry)
+  levels where the data are less reliable.
+notes: 'Data source: Annual data from BRES'

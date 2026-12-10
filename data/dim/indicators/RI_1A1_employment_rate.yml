@@ -1,0 +1,34 @@
+indicator_id: RI_1A1_employment_rate
+status: adopted
+priority: 1
+owner: SN
+outcome_area: More good jobs in priority growth sectors and/or growth zone locations
+indicator_summary: Employment rate
+indicator_definition: A measure of employment in the region relative to those who
+  could be employed.
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 3
+numerator_description: Employed residents
+denominator_description: Working age population (16-64)
+data_source_name: ONS Labour Force Survey
+dataset_table_id: 'LI01 Regional labour market: local indicators for counties, local
+  and unitary authorities'
+data_source_link: https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/datasets/li01regionallabourmarketlocalindicatorsforcountieslocalandunitaryauthorities
+source_geography: LA
+frequency: Quarterly
+latest_available_period: October 2024 to September 2025
+expected_next_release: '2026-04-21'
+lag_months: 4
+comparators: Previous year (this is better than the prior quarter as it deals with
+  seasonal employment)
+suggested_visualisation: Line chart showing annual potentially with UK comparator.
+  Highlight latest year vs previous year change with annotation or callout.
+data_availability: available
+confidence_quality_rating: Low
+known_limitations: The sample size for the LFS. This significantly impacts its quality
+  at local geographies, but there are not other sources that include both employees
+  and the self-employed.
+local_authority_mhclg: 'Yes'
+notes: 'Data source: quarterly from LFS, based on rolling annual data.'

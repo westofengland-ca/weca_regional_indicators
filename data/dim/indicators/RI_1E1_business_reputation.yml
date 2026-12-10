@@ -1,0 +1,12 @@
+indicator_id: RI_1E1_business_reputation
+status: proposed
+priority: 1
+owner: SN
+outcome_area: Increase awareness and reputation of the region
+indicator_summary: Reputation of region with businesses and business satisfaction
+polarity: 1
+order_within_priority: 8
+suggested_visualisation: TBC — survey-based. Likely horizontal bar chart of Likert-scale
+  responses or single KPI gauge with trend arrow once data available.
+data_availability: gap
+notes: GAP - Potential future WECA Quality of Life survey

@@ -1,0 +1,14 @@
+indicator_id: RI_4C1_skills_gaps
+status: proposed
+priority: 4
+owner: MJ
+outcome_area: Reduce the skills gaps and vacancy rates for priority growth sectors
+indicator_summary: Skills gaps and vacancy rates
+polarity: -1
+order_within_priority: 11
+suggested_visualisation: TBC — gap indicator. Once available, bar chart of vacancy
+  rates by sector with national benchmark.
+data_availability: gap
+known_limitations: Proxy measure only
+notes: GAP - Priority 1 indicator "Employment level and growth for priority sectors"
+  could be used as a suboptimal proxy

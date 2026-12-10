@@ -1,0 +1,24 @@
+indicator_id: RI_3C1_net_additional_dwellings
+status: adopted
+priority: 3
+owner: CJ
+outcome_area: Increase the availability and affordability of homes
+indicator_summary: Annual net increase in the number of dwellings
+polarity: 1
+units: Number of dwellings
+unit_type: count
+order_within_priority: 1
+numerator_description: Net additional dwellings
+denominator_description: Total existing stock
+data_source_name: Public data (LA level)
+source_geography: LA
+frequency: Annual
+expected_next_release: November
+lag_months: 7
+suggested_visualisation: Bar chart of net additions per year with target line. Secondary
+  line for % of existing stock.
+data_availability: available
+local_authority_mhclg: Yes - metric TBC
+notes: 'Data source: Public data at Local Authority level, which can be added up to
+  CA level.'
+other: 'Yes'

@@ -1,0 +1,19 @@
+indicator_id: RI_2F1_co2_transport
+status: proposed
+priority: 2
+owner: HB
+outcome_area: Reduce the carbon and environmental impact of transport
+indicator_summary: Regional CO2 emissions from transport
+polarity: -1
+units: kilotonnes CO2e
+unit_type: count
+order_within_priority: 11
+frequency: Annual
+expected_next_release: July
+lag_months: 24
+breakdowns_required: By transport sector
+suggested_visualisation: Area chart of emissions over time with target trajectory
+  line. Highlight gap between actual and target.
+framework_alignment: DfT Local Transport Outcomes Framework
+notes: Covered by Priority 5 Regional indicators
+other: DfT Local Transport Outcomes Framework

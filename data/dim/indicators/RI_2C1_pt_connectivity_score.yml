@@ -1,0 +1,25 @@
+indicator_id: RI_2C1_pt_connectivity_score
+status: adopted
+priority: 2
+owner: HB
+outcome_area: Increase connectivity and access to employment, education, health and
+  services
+indicator_summary: Public transport connectivity score to key services (education,
+  employment, health, retail)
+indicator_definition: Connectivity score by public transport to reach all amenities
+polarity: 1
+units: Score
+unit_type: score
+order_within_priority: 7
+numerator_description: Score based on journey times to amenities
+data_source_name: WECA Connectivity Model
+frequency: Annual
+expected_next_release: May
+lag_months: 1
+suggested_visualisation: Line chart of score/percentile over time. Benchmark against
+  national percentile. Choropleth map if spatial variation relevant.
+data_availability: available
+local_authority_mhclg: 'Yes'
+framework_alignment: DfT Local Transport Outcomes Framework
+notes: 'Data source: DfT Connectivity Model or WECA Connectivity Model'
+other: DfT Local Transport Outcomes Framework

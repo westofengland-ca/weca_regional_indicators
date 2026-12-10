@@ -1,0 +1,33 @@
+indicator_id: RI_2A1_bus_rail_trips
+status: adopted
+priority: 2
+owner: HB
+outcome_area: Increase satisfaction with public transport to increase journeys and
+  mode share
+indicator_summary: Bus and rail trips
+indicator_definition: Number of public transport (bus and rail) trips per person
+polarity: 1
+units: Trips per person
+unit_type: count
+order_within_priority: 1
+numerator_description: Total trips
+data_source_name: DfT (bus), ORR (rail)
+dataset_table_id: Bus01e; Table 1415
+data_source_link: https://assets.publishing.service.gov.uk/media/69c11f97cfa346b9d4704a50/bus01.ods;  https://dataportal.orr.gov.uk/media/1908/table-1415-time-series-of-passenger-entries-and-exits-and-interchanges-by-station.ods
+source_geography: UA
+geographic_aggregation_method: Not applicable
+frequency: Annual
+latest_available_period: 2024/5
+expected_next_release: Nov/Dec
+lag_months: 9
+breakdowns_required: 'WofE +NS, WofE CA, UA, rail (by station), bus: commercial/subsidised'
+comparators: Previous Years
+suggested_visualisation: 'Dual-axis chart: bars for absolute trips, line for trips
+  per head. Show bus and rail as stacked or grouped bars by year.'
+data_availability: available
+local_authority_mhclg: Yes - per head
+framework_alignment: DfT Local Transport Outcomes Framework
+notes: "Breakdown: WofE +NS, WofE CA, UA, rail (by station), bus: commercial/subsided,
+  fare-payer(by ticket type)/concessionary, disabled concessionary.\r\nData Source:
+  WECA data (bus), ORR (rail). THIS NEEDS TO BE SPLIT INTO 2 INDICATORS - STEVE"
+other: DfT Local Transport Outcomes Framework, DfT bus indicators

@@ -1,0 +1,29 @@
+indicator_id: RI_5A1_renewable_capacity_km2
+status: adopted
+priority: 5
+owner: SC
+outcome_area: Increase clean energy generation, infrastructure, green innovation and
+  skills
+indicator_summary: Installed renewable electricity capacity per km square
+indicator_definition: the sum of total MW of installed capacity for each UA divided
+  by the area of the MCA (LEP) in square Km using the boundary polygon lep_bdy_diss_poly
+  on the corporate POSTGIS database.
+polarity: 1
+units: MW/square km
+unit_type: rate
+order_within_priority: 10
+numerator_description: Renewable energy capacity
+denominator_description: Area (km²)
+data_source_name: DESNZ
+data_source_link: https://assets.publishing.service.gov.uk/media/68da76d2c487360cc70c9e9d/Renewable_electricity_by_local_authority_2014_-_2024.xlsx
+source_geography: UA
+frequency: Annual
+lag_months: 24
+breakdowns_required: energy source
+comparators: previous year
+suggested_visualisation: Line chart of MW/km² over time. Bar chart by LA/UA if breakdown
+  available. Include national comparator.
+data_availability: available
+confidence_quality_rating: High
+known_limitations: Top - down assessment
+notes: 'Data source: DESNZ'

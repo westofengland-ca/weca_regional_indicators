@@ -1,0 +1,28 @@
+indicator_id: RI_5_ghg_emissions
+status: adopted
+priority: 5
+owner: SC
+outcome_area: Making the West of England the home for green jobs and green growth
+indicator_summary: Regional greenhouse gas emissions
+indicator_definition: Sum of regional greenhouse gas emissions (territorial) from
+  transport, domestic, commercial, industrial and public sectors. The data are for
+  a calendar year, normally released in July. Do not use quarterly updates.
+polarity: -1
+units: kilotonnes CO2e
+unit_type: count
+order_within_priority: 1
+data_source_name: DESNZ
+data_source_link: https://www.data.gov.uk/dataset/723c243d-2f1a-4d27-8b61-cdb93e5b10ff/local_authority_carbon_dioxide_emissions
+source_geography: UA
+frequency: Annual
+expected_next_release: July
+lag_months: 24
+breakdowns_required: By transport, domestic, commercial, industrial, public
+comparators: previous year
+suggested_visualisation: Stacked area chart by sector (transport, domestic, commercial,
+  industrial, public) over time. Target trajectory line overlay.
+data_availability: available
+confidence_quality_rating: High
+known_limitations: Top - down assessment
+notes: "Breakdown by transport, domestic, commercial, industrial and public sectors.\r\n\r\nData
+  source: DESNZ"

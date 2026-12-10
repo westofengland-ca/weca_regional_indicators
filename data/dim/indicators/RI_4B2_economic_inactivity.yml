@@ -1,0 +1,19 @@
+indicator_id: RI_4B2_economic_inactivity
+status: adopted
+priority: 4
+owner: MJ
+outcome_area: Reduce employment inequalities for target groups
+indicator_summary: Proportion of residents aged 16-64 economically inactive
+polarity: -1
+units: '%'
+unit_type: percent
+order_within_priority: 6
+numerator_description: Economically inactive 16-64
+denominator_description: Total residents 16-64
+data_source_name: APS (ONS)
+frequency: Quarterly
+lag_months: 3
+suggested_visualisation: Line chart of % over time (downward = good) with England
+  comparator. Highlight gap.
+data_availability: available
+notes: APS (ONS)

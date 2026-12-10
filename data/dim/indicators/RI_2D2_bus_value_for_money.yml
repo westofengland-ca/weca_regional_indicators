@@ -1,0 +1,24 @@
+indicator_id: RI_2D2_bus_value_for_money
+status: adopted
+priority: 2
+owner: HB
+outcome_area: Easier to understand and navigate transport system which delivers value
+  for the customer
+indicator_summary: Bus - Satisfaction with Value for money
+indicator_definition: '% of bus passengers satisfied with value for money for their
+  journey'
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 3
+numerator_description: Satisfied bus users
+denominator_description: Total bus users surveyed
+data_source_name: Transport Focus
+frequency: Annual
+expected_next_release: September
+lag_months: 6
+suggested_visualisation: Line chart of % satisfied with value for money over time.
+  Include national benchmark from Transport Focus.
+data_availability: available
+notes: "Satisfaction with value for money amongst bus users\r\nData source: Transport
+  Focus"

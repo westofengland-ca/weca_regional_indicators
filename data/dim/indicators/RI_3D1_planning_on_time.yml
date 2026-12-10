@@ -1,0 +1,19 @@
+indicator_id: RI_3D1_planning_on_time
+status: adopted
+priority: 3
+owner: CJ
+outcome_area: Reduce barriers to delivering housing and commercial developments
+indicator_summary: Proportion of planning applications decided on time (dwellings)
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 8
+numerator_description: Applications decided on time
+denominator_description: Total planning applications
+data_source_name: District planning statistics (PS2)
+frequency: Quarterly
+lag_months: 6
+suggested_visualisation: Line chart of % decided on time with national benchmark.
+  Bar chart by district if breakdown available.
+data_availability: available
+notes: 'Data source: District planning application statistics (PS2)'

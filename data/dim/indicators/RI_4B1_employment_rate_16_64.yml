@@ -1,0 +1,20 @@
+indicator_id: RI_4B1_employment_rate_16_64
+status: adopted
+priority: 4
+owner: MJ
+outcome_area: Reduce employment inequalities for target groups
+indicator_summary: Employment rate 16-64 year olds
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 7
+numerator_description: Employed residents 16-64
+denominator_description: Total residents 16-64
+data_source_name: APS (ONS)
+frequency: Quarterly
+lag_months: 3
+suggested_visualisation: Line chart of % over time with England comparator. Annotate
+  latest year and direction of travel.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: APS (ONS)

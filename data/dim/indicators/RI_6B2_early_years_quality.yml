@@ -1,0 +1,19 @@
+indicator_id: RI_6B2_early_years_quality
+status: adopted
+priority: 6
+owner: MJ
+outcome_area: Increase access to childcare
+indicator_summary: Proportion of early years settings judged good or outstanding
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 3
+numerator_description: Settings judged good/outstanding
+denominator_description: Total early years settings
+data_source_name: Central gov statistics
+source_geography: LA
+frequency: Annual
+lag_months: 12
+suggested_visualisation: Line chart of % over time by LA. Include England comparator.
+data_availability: available
+notes: 'Data source: Central government statistics, available at Local Authority level'

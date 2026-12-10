@@ -1,0 +1,21 @@
+indicator_id: RI_3C2_house_price_earnings
+status: adopted
+priority: 3
+owner: CJ
+outcome_area: Increase the availability and affordability of homes
+indicator_summary: House price to workplace-based earnings ratio
+polarity: -1
+units: Ratio
+unit_type: ratio
+order_within_priority: 5
+numerator_description: House price
+denominator_description: Workplace-based earnings
+data_source_name: ONS (requested)
+frequency: Annual
+expected_next_release: March
+lag_months: 6
+suggested_visualisation: Line chart of ratio over time with England comparator. Lower
+  = more affordable, so annotate direction.
+data_availability: in development
+known_limitations: CA level data not yet available
+notes: Do not have CA level data - has been requested from ONS

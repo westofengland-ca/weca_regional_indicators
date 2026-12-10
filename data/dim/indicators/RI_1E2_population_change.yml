@@ -1,0 +1,19 @@
+indicator_id: RI_1E2_population_change
+status: adopted
+priority: 1
+owner: SN
+outcome_area: Increase awareness and reputation of the region
+indicator_summary: Change in total population
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 9
+denominator_description: Total population
+data_source_name: ONS
+frequency: Annual
+expected_next_release: July
+lag_months: 12
+suggested_visualisation: Line chart of population growth rate over time. Bar chart
+  alternative showing absolute change. Include England comparator line.
+data_availability: available
+notes: 'Data source: ONS'

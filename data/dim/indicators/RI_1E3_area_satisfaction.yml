@@ -1,0 +1,22 @@
+indicator_id: RI_1E3_area_satisfaction
+status: adopted
+priority: 1
+owner: SN
+outcome_area: Increase awareness and reputation of the region
+indicator_summary: Proportion of people who are satisfied with their local area as
+  a place to live
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 11
+numerator_description: Satisfied residents
+denominator_description: Total survey respondents
+data_source_name: DCMS
+frequency: Annual
+expected_next_release: December
+lag_months: 9
+suggested_visualisation: Line chart of % satisfied over time with England comparator.
+  Consider bullet chart showing latest value against target/benchmark.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: 'Data source: DCMS'

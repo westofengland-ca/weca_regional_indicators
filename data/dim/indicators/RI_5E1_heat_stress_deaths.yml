@@ -1,0 +1,30 @@
+indicator_id: RI_5E1_heat_stress_deaths
+status: adopted
+priority: 5
+owner: SC
+outcome_area: Increase climate resilience and protection, and reduce risk for homes,
+  businesses and infrastructure
+indicator_summary: Heat stress deaths
+indicator_definition: The number of heat associated deaths per million population
+  for the Avon and Somerset resilience forum area. This is in Table 3 of the heat
+  mortality monitoring data dataset.
+polarity: -1
+units: Deaths per million population
+unit_type: rate
+order_within_priority: 2
+numerator_description: Heat stress deaths
+denominator_description: Population (millions)
+data_source_name: UKHSA
+data_source_link: https://assets.publishing.service.gov.uk/media/67ebd7ade9c76fa33048c592/heat-mortality-monitoring-data-2024.ods
+source_geography: Resilience Forum Area
+frequency: Annual
+lag_months: 24
+breakdowns_required: none
+comparators: previous year
+suggested_visualisation: Bar chart of deaths per million by year. Likely volatile/event-driven
+  — use 3-year rolling average line overlay.
+data_availability: available
+confidence_quality_rating: High
+known_limitations: Doesn't match WECA boundary perfectly
+notes: 'Available at Resilience forum area (Avon and Somerset) area. Data source:
+  UKHSA'

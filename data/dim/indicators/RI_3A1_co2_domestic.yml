@@ -1,0 +1,17 @@
+indicator_id: RI_3A1_co2_domestic
+status: adopted
+priority: 3
+owner: CJ
+outcome_area: Improve the quality and sustainability of existing and new housing stock
+indicator_summary: Regional CO2 emissions from domestic sector
+polarity: -1
+units: kilotonnes CO2e
+unit_type: count
+order_within_priority: 11
+frequency: Annual
+expected_next_release: July
+lag_months: 24
+breakdowns_required: By sector (transport, domestic, commercial, industrial, public)
+suggested_visualisation: Area chart of emissions over time with target trajectory
+  line. Show per capita as secondary line.
+notes: Covered by Priority 5 Regional indicators

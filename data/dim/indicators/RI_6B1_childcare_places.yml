@@ -1,0 +1,22 @@
+indicator_id: RI_6B1_childcare_places
+status: adopted
+priority: 6
+owner: MJ
+outcome_area: Increase access to childcare
+indicator_summary: Proportion of childcare places relative to population of age groups
+  0-4
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 2
+numerator_description: Childcare places
+denominator_description: Population aged 0-4
+data_source_name: Central gov statistics / NOMIS
+source_geography: LA
+frequency: Annual
+lag_months: 12
+suggested_visualisation: Bar chart of ratio by LA over time. Include national benchmark
+  line.
+data_availability: available
+notes: 'Data source: Central government statistics, available at Local Authority level
+  + NOMIS Population Estimates'

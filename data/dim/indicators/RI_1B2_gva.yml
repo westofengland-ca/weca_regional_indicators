@@ -1,0 +1,32 @@
+indicator_id: RI_1B2_gva
+status: adopted
+priority: 1
+owner: SN
+outcome_area: Increase productivity and grow priority growth sectors, including SMEs
+indicator_summary: GVA per job
+indicator_definition: The headline productivity measure, gross value added per hour
+  measures how much is produced (or how much value is generated) for each hour worked
+  in the region.
+polarity: 1
+units: £
+unit_type: currency
+order_within_priority: 2
+numerator_description: Gross value added
+denominator_description: Hours worked
+data_source_name: ONS productivity data
+dataset_table_id: 'Subregional productivity: labour productivity indices by UK ITL2
+  and ITL3 subregions'
+data_source_link: https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/labourproductivity/datasets/subregionalproductivitylabourproductivitygvaperhourworkedandgvaperfilledjobindicesbyuknuts2andnuts3subregions
+source_geography: ITL2/3
+frequency: Annual
+latest_available_period: '2023'
+expected_next_release: June
+lag_months: 18
+comparators: Previous year
+suggested_visualisation: Line chart with trend over time
+data_availability: available
+confidence_quality_rating: Low
+known_limitations: These data suffer from all the same issues as the employment data
+  noted in row 3.
+local_authority_mhclg: GVA per hour worked
+notes: 'Data source: ONS subregional labour productivity'

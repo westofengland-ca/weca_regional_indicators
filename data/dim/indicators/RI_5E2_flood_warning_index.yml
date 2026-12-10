@@ -1,0 +1,30 @@
+indicator_id: RI_5E2_flood_warning_index
+status: adopted
+priority: 5
+owner: SC
+outcome_area: Increase climate resilience and protection, and reduce risk for homes,
+  businesses and infrastructure
+indicator_summary: Frequency and duration of flood warnings relative to 2020
+indicator_definition: Run the pipeline in the github repo https://github.com/stevecrawshaw/fwii/blob/main/SUMMARY.md
+  to generate the composite indicator. This is a weighted indicator of fluvial and
+  coastal flood warning data relative to 2020. So if the indicator was 100 it would
+  be the same as 2020. Full description is given in the repo.
+polarity: -1
+units: Index relative to 2020 baseline.
+unit_type: index
+order_within_priority: 3
+baseline_year: 2020
+data_source_link: 'stevecrawshaw/fwii: West of England Regional Flood Monitoring Indicator'
+frequency: Annual
+lag_months: 13
+breakdowns_required: fluvial and coastal
+comparators: 2020 baseline
+suggested_visualisation: Line chart of index relative to 2020 baseline (horizontal
+  line at 0%). Annotate extreme weather years.
+data_availability: available
+confidence_quality_rating: High
+known_limitations: Proxy measure for actual flooding.
+local_authority_mhclg: Yes - flood resilience metric tbc
+notes: The Flood Warning Intensity Index (FWII) is a duration-weighted composite indicator
+  that tracks flood warning activity as a proxy for flooding events in the West of
+  England.

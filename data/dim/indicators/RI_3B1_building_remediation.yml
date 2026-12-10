@@ -1,0 +1,23 @@
+indicator_id: RI_3B1_building_remediation
+status: proposed
+priority: 3
+owner: CJ
+outcome_area: Accelerate cladding remediation
+indicator_summary: Number of known buildings in a) in works package and b) completed
+  from Homes England remediation system
+polarity: -1
+units: Number
+unit_type: count
+order_within_priority: 4
+numerator_description: Buildings remediated
+denominator_description: Total buildings tracked
+data_source_name: Homes England
+frequency: Monthly
+lag_months: 1
+suggested_visualisation: Stacked bar showing cumulative completed vs in-progress vs
+  outstanding, over time. Progress toward total.
+data_availability: available
+known_limitations: Only tracks Homes England portfolio
+local_authority_mhclg: Yes - Completed remediation of unique buildings
+notes: 'Data source: Homes England data. Do not have a view of every building that
+  needs remediation, only those tracked by Homes England.'

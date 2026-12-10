@@ -1,0 +1,22 @@
+indicator_id: RI_3A3_non_decent_homes
+status: adopted
+priority: 3
+owner: CJ
+outcome_area: Improve the quality and sustainability of existing and new housing stock
+indicator_summary: Proportion of non - decent homes
+polarity: -1
+units: '%'
+unit_type: percent
+order_within_priority: 2
+numerator_description: Non-decent homes
+denominator_description: Total dwellings
+data_source_name: English Housing Survey
+source_geography: LA
+frequency: Annual
+expected_next_release: May
+lag_months: 14
+suggested_visualisation: Line chart of % non-decent over time (downward = good). Grouped
+  bar by LA. Highlight YoY improvement.
+data_availability: available
+local_authority_mhclg: Yes - % rental and % social housing deemed decent
+notes: 'Data source: Non-decent homes by Local Authority (English Housing Survey)'

@@ -1,0 +1,22 @@
+indicator_id: RI_2E1_dev_site_connectivity
+status: proposed
+priority: 2
+owner: HB
+outcome_area: Provide the transport services needed to support new housing, existing
+  communities, and employment
+indicator_summary: Number of new development sites achieving target connectivity scores
+  (key sites only - size to be determines)
+polarity: 1
+units: Number
+unit_type: count
+order_within_priority: 9
+numerator_description: Sites achieving target scores
+denominator_description: Total key development sites
+data_source_name: WECA Connectivity Model
+breakdowns_required: By site size, planning stage
+suggested_visualisation: TBC — once metric developed, horizontal bar chart by key
+  site showing connectivity score vs target threshold.
+data_availability: gap
+known_limitations: Metric not yet developed
+notes: 'Could be broken down by site size, or stage in planning. GAP - Not yet measured,
+  metric would need to be developed. Source: WECA Connectivity Model'

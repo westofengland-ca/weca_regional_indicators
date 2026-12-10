@@ -1,0 +1,18 @@
+indicator_id: RI_4B6_claimant_deprived_wards
+status: proposed
+priority: 4
+owner: MJ
+outcome_area: Reduce employment inequalities for target groups
+indicator_summary: Ward claimant counts in deprived wards as % of working age population.
+  Compare most deprived to the mean
+polarity: -1
+order_within_priority: 10
+numerator_description: Claimants in deprived wards
+denominator_description: Working age population in deprived wards
+data_source_name: Nomis
+frequency: Monthly
+lag_months: 1
+suggested_visualisation: 'Dual bar chart: deprived wards rate vs mean rate over time.
+  Line chart of the gap between them.'
+data_availability: available
+notes: 'Data source: Nomis'

@@ -1,0 +1,27 @@
+indicator_id: RI_2B1_walk_cycle_rate
+status: adopted
+priority: 2
+owner: HB
+outcome_area: Increase active travel journeys and satisfaction to increase mode share
+indicator_summary: Proportion of adults who walk or cycle for travel purposes at least
+  twice in the past 28 days
+indicator_definition: '% of adults or walk/cycle for travel purposes at least twice
+  in the past 28 days'
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 4
+numerator_description: Adults walking/cycling for travel
+denominator_description: Adult population
+data_source_name: Sport England / DfT
+frequency: Annual
+expected_next_release: April
+lag_months: 5
+suggested_visualisation: Line chart of % adults walking/cycling over time with England
+  comparator. Bar chart showing YoY change.
+data_availability: available
+integrated_settlement: 'Yes'
+local_authority_mhclg: 'Yes'
+framework_alignment: DfT Local Transport Outcomes Framework
+notes: 'Data source: Sport England/DfT'
+other: DfT Local Transport Outcomes Framework

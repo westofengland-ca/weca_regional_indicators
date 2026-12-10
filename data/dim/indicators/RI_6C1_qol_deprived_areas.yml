@@ -1,0 +1,14 @@
+indicator_id: RI_6C1_qol_deprived_areas
+status: proposed
+priority: 6
+owner: MJ
+outcome_area: Reduce inequality
+indicator_summary: Quality of Life in deprived areas (TBC)
+polarity: 1
+order_within_priority: 9
+frequency: Quarterly
+lag_months: 3
+suggested_visualisation: TBC — gap indicator. Once survey launched, bullet chart or
+  radar chart of composite scores by area.
+data_availability: gap
+notes: GAP - Potential future WECA Quality of Life survey
