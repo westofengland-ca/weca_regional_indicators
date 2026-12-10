@@ -5,6 +5,7 @@ on:
       - "data/fact/**"
       - "scripts/R/dim_*.R"
       - "scripts/R/validate_dim.R"
+      - "docs/dim-schema.md"
       - ".github/workflows/validate-dim.yml"
   push:
     branches: main
@@ -13,6 +14,7 @@ on:
       - "data/fact/**"
       - "scripts/R/dim_*.R"
       - "scripts/R/validate_dim.R"
+      - "docs/dim-schema.md"
       - ".github/workflows/validate-dim.yml"
   workflow_dispatch:
 
