@@ -16,28 +16,12 @@ Everything lives at the repository root (no nested `projects/` directory). Chapt
 
 ### Quarto Report
 
-**Tech Stack:**
-
-- **Rendering:** Quarto
-- **R:** Managed via `renv`
-- **IDE:** Positron (recommended)
-
 **Architecture Pattern:**
 
 - **R-only:** All chapters use R; Python is not part of the toolchain
 - **Modular:** Each chapter has its own directory to prevent merge conflicts
 - **Freeze execution:** Chapters only re-render when source changes (`freeze: auto`)
 - **Shared resources:** `data/` and `scripts/` directories contain assets used across chapters
-
-**Chapter Structure:**
-Each priority area has a dedicated chapter directory under `chapters/`:
-
-- `chapters/01-economy/` - Contributing to national economic growth
-- `chapters/02-transport/` - Better public transport connectivity
-- `chapters/03-place/` - Affordable/sustainable homes
-- `chapters/04-skills/` - Future-ready skills development
-- `chapters/05-environment/` - Green jobs and growth
-- `chapters/06-child-poverty/` - Lifting families out of poverty
 
 ## Working with the Report
 
@@ -169,39 +153,11 @@ Use these tools instead of guessing R function signatures. Particularly valuable
 cd presentation && quarto render      # writes presentation/_output/
 ```
 
-**How content is derived** (`scripts/R/presentation_manifest.R`):
-
-| Deck element | Comes from |
-|---|---|
-| Priority order and section titles | `_quarto.yml` chapter list, chapter YAML `title`/`subtitle` |
-| Contents slide bullets | the `## Priority Areas` list in `index.qmd`, links retargeted at deck sections |
-| Which charts appear, and their order | chart chunks in `chapters/*/index.qmd` |
-| The chart image itself | the PNG the book already cached in `_freeze/` |
-| Slide heading and alt text | the chunk's preceding `##` heading and its `fig-alt` |
-
-**A chart chunk is any chunk carrying `fig-alt:`.** That is the whole rule. Add a chart to a chapter with alt text and it becomes a slide; no deck file needs touching. Chunks without `fig-alt` — GT summary tables, setup — are skipped, which is what keeps tables out of the deck. Two charts under one indicator are two chunks, so they get a slide each.
-
-**Structure:** level-1 headings open one vertical stack per priority, with `navigation-mode: linear` so left/right steps through all 61 slides in reading order while the stacks still drive the overview grid (`o` key) and deep links.
-
-Chart slides keep their `##` heading in the DOM for screen readers and the overview, but hide it visually (`.chart-slide` in `weca-reveal.scss`) — each plot already renders its own title, subtitle and source caption.
+**A chart chunk is any chunk carrying `fig-alt:`.** That is the whole rule: add a chart to a chapter with alt text and it becomes a slide; chunks without `fig-alt` (GT tables, setup) are skipped. Everything else about how the deck is derived is in [`docs/presentation.md`](docs/presentation.md).
 
 **The deck is never frozen** (`freeze: false`): it must always reflect the book's current `_freeze/`. If a chart chunk has no cached figure the render stops with an error naming the chunk — that means the book's freeze cache is stale and the book needs re-rendering first. For the same reason CI renders the book, then the deck, then copies `presentation/_output` into `_output/presentation` before publishing (see [Deployment](#deployment) below).
 
 `presentation/figures/` is a gitignored copy of the cached PNGs plus `weca_logo.jpg`, refreshed on every render; Quarto cannot pull resources in from outside the presentation project.
-
-**Data locations:**
-
-- `data/` - Project data assets
-- Raw data sources should be documented in chapter READMEs
-- Processed data should be reproducible via documented scripts
-
-## Output
-
-Rendered reports are written to:
-
-- `_output/` (configured in `_quarto.yml`)
-
-This directory is gitignored - only source files are version controlled.
 
 ## Deployment
 
@@ -217,12 +173,6 @@ Pages is configured under Settings → Pages → Source: **GitHub Actions** (not
 ```bash
 bash scripts/hooks/install-hooks.sh
 ```
-
-**What the hook scans for:**
-
-- `.env` files (blocked automatically)
-- API keys (OpenAI, GitHub, AWS, Slack)
-- Variable assignments containing passwords, tokens, credentials
 
 **If a commit is blocked:**
 
