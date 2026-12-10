@@ -8,7 +8,7 @@ indicator_definition: Number of ebike and e-scooter trips per year
 polarity: 1
 units: Trips
 unit_type: count
-order_within_priority: 6
+order_within_priority: 7
 numerator_description: Total hire trips
 data_source_name: Local data
 frequency: Monthly

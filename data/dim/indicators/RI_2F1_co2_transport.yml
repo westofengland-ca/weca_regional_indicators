@@ -7,7 +7,7 @@ indicator_summary: Regional CO2 emissions from transport
 polarity: -1
 units: kilotonnes CO2e
 unit_type: count
-order_within_priority: 11
+order_within_priority: 12
 frequency: Annual
 expected_next_release: July
 lag_months: 24

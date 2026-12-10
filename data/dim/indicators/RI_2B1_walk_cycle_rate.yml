@@ -10,7 +10,7 @@ indicator_definition: '% of adults or walk/cycle for travel purposes at least tw
 polarity: 1
 units: '%'
 unit_type: percent
-order_within_priority: 4
+order_within_priority: 5
 numerator_description: Adults walking/cycling for travel
 denominator_description: Adult population
 data_source_name: Sport England / DfT

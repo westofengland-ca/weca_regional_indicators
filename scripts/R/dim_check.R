@@ -17,6 +17,7 @@ check_dim <- function(dim_dir, fact_dir) {
   validate <- dim_record_validator()
   paths <- list.files(file.path(dim_dir, "indicators"), "\\.yml$", full.names = TRUE)
 
+  parsed <- list()
   out <- lapply(paths, \(path) {
     id <- sub("\\.yml$", "", basename(path))
     record <- tryCatch(read_dim_yaml(path), error = \(e) e)
@@ -24,15 +25,73 @@ check_dim <- function(dim_dir, fact_dir) {
       return(findings("error", "parse", id,
         paste("Not valid YAML:", conditionMessage(record))))
     }
+    parsed[[basename(path)]] <<- record
+    stem <- id
     if (is.character(record$indicator_id) && length(record$indicator_id) == 1L) {
       id <- record$indicator_id
     }
+    mismatch <- if (!identical(stem, id)) {
+      findings("error", "filename_mismatch", id, paste0(
+        "file is named ", stem, ".yml; rename it to ", id, ".yml"))
+    }
     rbind(
       schema_findings(validate(record), id, schema),
-      catalogue_findings(record, id, schema)
+      catalogue_findings(record, id, schema),
+      mismatch
     )
   })
-  do.call(rbind, c(list(findings()), out))
+  do.call(rbind, c(list(findings()), out, list(store_findings(parsed, fact_dir))))
+}
+
+# Rules that need every record at once, or the FACT files.
+# `records` is a list of parsed records named by file name.
+store_findings <- function(records, fact_dir) {
+  field <- \(f, na) vapply(unname(records), \(r) {
+    v <- r[[f]]
+    # Wrong types are reported by the schema; treat them as absent here.
+    if (length(v) == 1L && is.atomic(v) && typeof(v) == typeof(na)) v else na
+  }, na)
+  ids <- field("indicator_id", NA_character_)
+  files <- names(records)
+
+  priority <- field("priority", NA_integer_)
+  id_digit <- suppressWarnings(as.integer(sub("^RI_([0-9]).*", "\\1", ids)))
+  bad_prio <- !is.na(id_digit) & !is.na(priority) & id_digit != priority
+
+  # Summary tables sort adopted indicators by position within priority.
+  order <- field("order_within_priority", NA_integer_)
+  adopted <- field("status", NA_character_) %in% "adopted" & !is.na(order)
+  slot <- paste(priority, order)
+  clash <- adopted & slot %in% slot[adopted][duplicated(slot[adopted])]
+
+  fact_ids <- sub("\\.csv$", "", list.files(fact_dir, "\\.csv$"))
+  orphan <- setdiff(fact_ids, ids)
+  status <- field("status", NA_character_)
+  has_fact <- ids %in% fact_ids
+  planned <- status %in% "adopted" & !has_fact
+  unadopted <- status %in% c("proposed", "retired") & has_fact
+
+  dup <- ids[!is.na(ids) & duplicated(ids)]
+  rbind(
+    findings(),
+    do.call(rbind, lapply(unique(dup), \(id) {
+      findings("error", "duplicate_id", id, paste0(
+        "indicator_id appears in more than one file: ",
+        paste(files[ids %in% id], collapse = ", ")))
+    })),
+    findings("error", rep("priority_mismatch", sum(bad_prio)), ids[bad_prio], paste0(
+      "priority is ", priority[bad_prio], " but the ID says priority ", id_digit[bad_prio])),
+    findings("error", rep("duplicate_order", sum(clash)), ids[clash], vapply(which(clash), \(i) {
+      paste0("order_within_priority ", order[i], " in priority ", priority[i],
+        " is shared with ", paste(setdiff(ids[clash & slot == slot[i]], ids[i]), collapse = ", "))
+    }, "")),
+    findings("error", rep("fact_without_dim", length(orphan)), orphan,
+      paste0("FACT file has no DIM record; add data/dim/indicators/", orphan, ".yml")),
+    findings("warning", rep("planned", sum(planned)), ids[planned],
+      rep("adopted but not yet implemented (no FACT file)", sum(planned))),
+    findings("warning", rep("fact_not_adopted", sum(unadopted)), ids[unadopted],
+      paste0("has a FACT file but status is ", status[unadopted]))
+  )
 }
 
 # JSON Schema has no warning severity, so the catalogue-critical fields are
