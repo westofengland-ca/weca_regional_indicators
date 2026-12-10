@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_3E1_area_satisfaction_xref
 status: adopted
 priority: 3

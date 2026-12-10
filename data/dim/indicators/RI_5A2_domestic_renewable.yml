@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_5A2_domestic_renewable
 status: adopted
 priority: 5

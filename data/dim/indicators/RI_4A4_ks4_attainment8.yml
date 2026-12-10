@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_4A4_ks4_attainment8
 status: adopted
 priority: 4

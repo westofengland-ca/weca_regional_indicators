@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_4A2_level4_plus
 status: adopted
 priority: 4

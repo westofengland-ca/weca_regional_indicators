@@ -64,6 +64,11 @@
 - [ ] Dependencies are documented in environment files
 - [ ] Data refresh workflow is documented
 
+### Indicator metadata (only if this PR changes `data/dim/`)
+
+- [ ] `Rscript scripts/R/validate_dim.R` reports no errors
+- [ ] Re-rendered the affected chapters and `index.qmd`, and committed `_freeze/` (the published report is built from the freeze cache, so DIM edits don't show up otherwise)
+
 **Full QA Checklist:** See [`QA_CHECKLIST.md`](../QA_CHECKLIST.md)
 
 ---

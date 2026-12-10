@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_4B1_employment_rate_16_64
 status: adopted
 priority: 4

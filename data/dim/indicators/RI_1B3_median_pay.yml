@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_1B3_median_pay
 status: adopted
 priority: 1

@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_2E1_dev_site_connectivity
 status: proposed
 priority: 2

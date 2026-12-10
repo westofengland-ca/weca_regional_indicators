@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_3A2_homes_epc_c_plus
 status: adopted
 priority: 3

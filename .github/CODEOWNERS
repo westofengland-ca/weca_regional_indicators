@@ -1,0 +1,4 @@
+# Changes to indicator metadata (DIM records, schema, lookups) need review
+# from a code owner. Takes effect once branch protection requires code-owner
+# review on main.
+/data/dim/ @stevecrawshaw

@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_4C1_skills_gaps
 status: proposed
 priority: 4

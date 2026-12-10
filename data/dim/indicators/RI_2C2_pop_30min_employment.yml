@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.yml
 indicator_id: RI_2C2_pop_30min_employment
 status: adopted
 priority: 2
