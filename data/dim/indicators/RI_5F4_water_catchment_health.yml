@@ -1,0 +1,31 @@
+indicator_id: RI_5F4_water_catchment_health
+status: adopted
+priority: 5
+owner: SC
+outcome_area: Increase nature recovery
+indicator_summary: Proportion of watercourses in good ecological health
+indicator_definition: The percentage of watercourses in good ecological health category
+  for the Bristol Avon and North Somerset Streams catchment. It will be necessary
+  to look at the historic classifications spreadsheet as the most recent data is not
+  always available on the website.
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 4
+numerator_description: Watercourses in Good condition
+denominator_description: Total watercourses
+data_source_name: Environment Agency
+data_source_link: Classifications data for Avon Bristol and Somerset North Streams
+  Management Catchment | Catchment Data Explorer
+source_geography: Catchment Area
+frequency: Annual
+lag_months: 15
+breakdowns_required: health categories
+comparators: previous period
+suggested_visualisation: Bar chart of % watercourses in Good condition by catchment.
+  Slow-moving, so compare latest vs previous assessment period.
+data_availability: available
+confidence_quality_rating: Medium
+known_limitations: Infrequent updates
+notes: 'Available at Catchment area. Data source: Environment Agency, which is updated
+  infrequently.'

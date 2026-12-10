@@ -1,0 +1,21 @@
+indicator_id: RI_4A3_apprenticeship_starts
+status: adopted
+priority: 4
+owner: MJ
+outcome_area: Improve educational outcomes and skills for life, further learning,
+  good work and progression. Focussing on priority growth sectors and target groups.
+indicator_summary: Change in apprenticeship starts from the previous year
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 8
+numerator_description: Apprenticeship starts (current yr)
+denominator_description: Apprenticeship starts (previous yr)
+data_source_name: DfE
+frequency: Annual
+expected_next_release: November
+lag_months: 4
+suggested_visualisation: Bar chart of YoY % change per year. Colour positive/negative.
+  Overlay line of absolute starts if available.
+data_availability: available
+notes: 'Data source: DfE'

@@ -1,0 +1,20 @@
+indicator_id: RI_3C4_temp_accommodation
+status: adopted
+priority: 3
+owner: CJ
+outcome_area: Increase the availability and affordability of homes
+indicator_summary: Number and rate in temporary accommodation
+polarity: -1
+units: No. of households
+unit_type: count
+order_within_priority: 7
+numerator_description: Households in temp accommodation
+data_source_name: Public data (homelessness tables)
+frequency: Quarterly
+lag_months: 6
+suggested_visualisation: Line chart of rate per 1,000 households over time. Bar chart
+  of absolute numbers. Highlight YoY direction.
+data_availability: available
+local_authority_mhclg: Rate of households with children in temporary accommodation
+  per 1,000
+notes: 'Data source: Public data (tables on homelessness)'

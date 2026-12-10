@@ -1,0 +1,25 @@
+indicator_id: RI_2B3_active_travel_satisfaction
+status: adopted
+priority: 2
+owner: HB
+outcome_area: Increase active travel journeys and satisfaction to increase mode share
+indicator_summary: Active travel satisfaction
+indicator_definition: Average % of survey respondents satisfied with walking and cycling
+  provision
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 5
+numerator_description: Satisfied people
+denominator_description: All people (all survey respondents)
+data_source_name: Sustrans (potential)
+frequency: Annual
+expected_next_release: October
+lag_months: 4
+breakdowns_required: Walking, Cycling
+suggested_visualisation: TBC — grouped bar chart by walking/cycling satisfaction once
+  survey data established.
+data_availability: gap
+known_limitations: Methodology issues
+notes: Walking, Cycling, GAP - but Sustrans collects this data for BCC and could be
+  commissioned to expand the survey. Some methodology issues

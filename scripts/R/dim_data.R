@@ -1,28 +1,13 @@
 # Common packages are loaded in scripts/R/_common.R, which sources this file.
 
-file.exists(here("data", "common_project_data", "indicators-master.xlsx")) |>
-  stopifnot()
-# reconcile with validation list in Reference tab
-# of indicators_master.xlsx
-valid_unit_types <- c(
-  "percent",
-  "count",
-  "currency",
-  "rate",
-  "index",
-  "score",
-  "ratio"
-)
+source(here("scripts", "R", "dim_load.R"))
 
-
-core_dim_data_tbl <- read_excel(
-  here("data", "common_project_data", "indicators-master.xlsx"),
-  sheet = "indicators",
-  range = "A2:AP100"
-) |>
-  filter(!is.na(indicator_id), include)
-
-stopifnot(all(core_dim_data_tbl$unit_type %in% valid_unit_types))
+# DIM records live in data/dim/indicators/, one YAML file per indicator
+# (ADR-0001). load_dim() validates them against data/dim/schema.yml and stops
+# on errors. core_dim_data_tbl keeps its long-standing meaning: adopted
+# indicators only.
+core_dim_data_tbl <- load_dim() |>
+  filter(include)
 
 get_dim_priority <- function(dim_data_tbl, priority) {
   p_str <- as.character(priority)

@@ -1,0 +1,31 @@
+indicator_id: RI_5B1_nondom_epc_a
+status: adopted
+priority: 5
+owner: SC
+outcome_area: More businesses and organisations supported to reduce emissions
+indicator_summary: Share of non-domestic buildings with an Energy Performance Certificate
+  rating of A or A+
+indicator_definition: Proportion of the non domestic buildings dataset for the most
+  recent calendar year which has a current energy rating of A or A+. Data are deduplicatted
+  such that only the most recent certificates are used.
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 8
+numerator_description: Non-domestic buildings EPC A/A+
+denominator_description: Total non-domestic buildings
+data_source_name: MHCLG
+data_source_link: Energy Performance of Buildings Data England and Wales
+source_geography: UA
+frequency: Monthly
+lag_months: 2
+breakdowns_required: none
+comparators: previous year
+suggested_visualisation: Line chart of % over time. Slow-moving metric so bar chart
+  may be clearer with fewer data points.
+data_availability: available
+confidence_quality_rating: High
+known_limitations: Captures the certification, but many properties will not have a
+  certificate.
+analysis: https://github.com/stevecrawshaw/mca-data/blob/main/outcomes-framework-epc-non-domestic.sql
+notes: 'Data source: MHCLG'

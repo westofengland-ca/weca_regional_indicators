@@ -1,0 +1,27 @@
+indicator_id: RI_2A2_pt_satisfaction
+status: adopted
+priority: 2
+owner: HB
+outcome_area: Increase satisfaction with public transport to increase journeys and
+  mode share
+indicator_summary: Bus satisfaction
+indicator_definition: '% satisfied with bus journey'
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 3
+numerator_description: Satisfied passengers
+denominator_description: All bus passengers
+data_source_name: Transport Focus
+frequency: Annual
+expected_next_release: September
+lag_months: 6
+breakdowns_required: Fare-payer, concessionary, disabled
+comparators: Previous Years
+suggested_visualisation: Line chart of % satisfied over time. Grouped bars by fare-payer
+  vs concessionary if breakdowns available.
+data_availability: available
+framework_alignment: DfT Local Transport Outcomes Framework
+notes: "Breakdown: Fare-payer and concessionary, disabled passengers\r\n\r\nData source:
+  Transport Focus"
+other: DfT Local Transport Outcomes Framework, DfT bus indicators

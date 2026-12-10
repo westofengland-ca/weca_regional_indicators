@@ -1,0 +1,22 @@
+indicator_id: RI_4A4_ks4_attainment8
+status: adopted
+priority: 4
+owner: MJ
+outcome_area: Improve educational outcomes and skills for life, further learning,
+  good work and progression. Focussing on priority growth sectors and target groups.
+indicator_summary: Proportion of working-age residents qualified to Level 4 and above.
+polarity: 1
+units: Score
+unit_type: score
+order_within_priority: 9
+data_source_name: DfE
+frequency: Annual
+expected_next_release: October
+lag_months: 4
+breakdowns_required: By FSM Eligible, Disadvantage Status
+suggested_visualisation: Grouped bar chart by FSM eligible vs non-FSM over time. Line
+  chart of gap between groups.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: "Breakdown by 'FSM Eligible' and 'Disadvantage Status'\r\n\r\nData source:
+  DfE"

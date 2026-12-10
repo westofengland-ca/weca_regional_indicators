@@ -1,0 +1,17 @@
+indicator_id: RI_6D2_life_expectancy_gap
+status: adopted
+priority: 6
+owner: MJ
+outcome_area: Increase quality of life, health and wellbeing for children and families
+indicator_summary: Life Expectancy gap (difference between life expectancy in most
+  deprived vs. least deprived MSOAS)
+polarity: -1
+units: Years
+unit_type: count
+order_within_priority: 10
+data_source_name: Fingertips
+breakdowns_required: By deprivation (most vs least deprived MSOAs)
+suggested_visualisation: Dumbbell chart showing life expectancy in most deprived vs
+  least deprived MSOAs, over time. Line chart of the gap (years).
+data_availability: available
+notes: 'Data source: Fingertips'

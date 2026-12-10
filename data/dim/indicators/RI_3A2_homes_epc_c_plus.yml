@@ -1,0 +1,21 @@
+indicator_id: RI_3A2_homes_epc_c_plus
+status: adopted
+priority: 3
+owner: SC
+outcome_area: Improve the quality and sustainability of existing and new housing stock
+indicator_summary: Proportion of homes with an Energy Performance Certificate rating
+  C or above
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 3
+numerator_description: Homes with EPC C+
+denominator_description: Total homes
+data_source_name: MHCLG & VOA
+frequency: Monthly
+lag_months: 2
+suggested_visualisation: Line chart of % over time with target trajectory. Stacked
+  bar by LA if breakdown available.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: 'Data source: MHCLG & VOA'

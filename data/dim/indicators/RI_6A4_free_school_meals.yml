@@ -1,0 +1,21 @@
+indicator_id: RI_6A4_free_school_meals
+status: adopted
+priority: 6
+owner: MJ
+outcome_area: Improve life chances for children living in poverty
+indicator_summary: Proportion of pupils eligible for free school meals
+polarity: -1
+units: '%'
+unit_type: percent
+order_within_priority: 6
+numerator_description: Pupils eligible for FSM
+denominator_description: Total school pupils
+data_source_name: DfE
+source_geography: LA
+frequency: Annual
+expected_next_release: December
+lag_months: 3
+suggested_visualisation: Line chart of % over time (increasing = worsening) by LA.
+  Include England comparator.
+data_availability: available
+notes: 'Data source: DfE, Available at Local Authority level'

@@ -1,0 +1,21 @@
+indicator_id: RI_6D4_child_health_2yr_review
+status: adopted
+priority: 6
+owner: MJ
+outcome_area: Increase quality of life, health and wellbeing for children and families
+indicator_summary: Children achieving good level of development at 2-2.5 year review
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 4
+numerator_description: Children achieving good development at 2-2.5yr review
+denominator_description: Total children at 2-2.5yr review
+data_source_name: Fingertips
+source_geography: LA
+frequency: Annual
+expected_next_release: December
+lag_months: 36
+suggested_visualisation: Line chart of % over time by LA. Include England comparator.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: 'Data source: Fingertips - only at Local Authority level'

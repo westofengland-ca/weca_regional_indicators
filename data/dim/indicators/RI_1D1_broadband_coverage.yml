@@ -1,0 +1,26 @@
+indicator_id: RI_1D1_broadband_coverage
+status: adopted
+priority: 1
+owner: SM
+outcome_area: Deliver more energy infrastructure, digital infrastructure and workspaces
+indicator_summary: High speed broadband coverage in the region
+indicator_definition: Gigabit and superfast broadband coverage as a proportion of
+  households
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 6
+numerator_description: Weighted coverage
+denominator_description: Total premises
+data_source_name: Ofcom Connected Nations
+source_geography: UA
+frequency: Biennial
+expected_next_release: May
+lag_months: 5
+suggested_visualisation: Line chart showing weighted % of coverage for <30Mbps and
+  ≥1000Mbps, over time.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: "Ofcom data are provided at UA level\r\n\r\n% of commercial and residential
+  premises with <30mbps in the region\r\n\r\n% of commercial and residential premises
+  with 1000mbps in the region\r\n\r\nData source: Ofcom Connected Nations"

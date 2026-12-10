@@ -1,0 +1,32 @@
+indicator_id: RI_1B3_median_pay
+status: adopted
+priority: 1
+owner: SN
+outcome_area: Increase productivity and grow priority growth sectors, including SMEs
+indicator_summary: Gross median monthly pay
+indicator_definition: The monthly pay of the worker in the middle of the regional
+  paypacket range, before accounting for taxes and other deductions.
+polarity: 1
+units: £
+unit_type: currency
+order_within_priority: 5
+numerator_description: Gross median monthly pay
+data_source_name: ONS publication of  HMRC Pay As You Earn Real Time Information
+dataset_table_id: Earnings and employment from Pay As You Earn Real Time Information,
+  non-seasonally adjusted
+data_source_link: https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/realtimeinformationstatisticsreferencetablenonseasonallyadjusted
+source_geography: LA
+geographic_aggregation_method: Area-weighted
+frequency: Monthly
+latest_available_period: '2026-02-01'
+expected_next_release: April
+lag_months: 1
+comparators: Previous year
+suggested_visualisation: Line chart with trend over time
+data_availability: available
+confidence_quality_rating: High
+known_limitations: Only includes those on PAYE (i.e. no self-employed, undocumented
+  wages or non-PAYE wages)
+local_authority_mhclg: 'Yes'
+notes: 'Data source: HMRC Real Time Information provides monthly median pay at LA
+  level.'

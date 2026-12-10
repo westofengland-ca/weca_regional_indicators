@@ -1,0 +1,21 @@
+indicator_id: RI_4B5_below_living_wage
+status: adopted
+priority: 4
+owner: MJ
+outcome_area: Reduce employment inequalities for target groups
+indicator_summary: Proportion of residents earning less than the Real Living Wage
+polarity: -1
+units: '%'
+unit_type: percent
+order_within_priority: 5
+numerator_description: Residents earning < Real Living Wage
+denominator_description: Total residents
+data_source_name: ONS
+source_geography: LA
+frequency: Annual
+expected_next_release: October
+lag_months: 6
+suggested_visualisation: Line chart of % over time (downward = good) by LA. Include
+  England comparator.
+data_availability: available
+notes: 'Data source: ONS, at Local Authority Level Only'

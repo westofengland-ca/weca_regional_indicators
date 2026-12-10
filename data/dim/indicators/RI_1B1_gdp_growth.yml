@@ -1,0 +1,33 @@
+indicator_id: RI_1B1_gdp_growth
+status: adopted
+priority: 1
+owner: SN
+outcome_area: Increase productivity and grow priority growth sectors, including SMEs
+indicator_summary: Real GDP growth rate
+indicator_definition: Increase in gross domestic product after accounting for inflation.
+polarity: 1
+units: £m
+unit_type: currency
+order_within_priority: 1
+numerator_description: GDP level indexed to 2020
+baseline_year: 2020
+data_source_name: ONS GDP
+dataset_table_id: 'Regional gross domestic product: all ITL regions'
+data_source_link: https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/regionalgrossdomesticproductallnutslevelregions
+source_geography: ITL2/3
+frequency: Annual
+latest_available_period: '2023'
+expected_next_release: April (2026)
+lag_months: 16
+comparators: Previous year
+target_ambition: 28% over 10 years
+suggested_visualisation: Line chart of GDP indexed to 2020 to show growth. Ideally
+  the line would use 2025 as the base year, but we don't yet have data for this year
+  and it only makes sense to do this once we have data for a couple of years past
+  2025
+data_availability: available
+confidence_quality_rating: Medium
+known_limitations: Data not timely and we have to model the low-level elements of
+  each priority sector, decreasing the quality further.
+notes: "Data source: ONS GDP by LA and/or ITL2/3\r\nCan model this to recent periods
+  as the data are not timely."

@@ -1,0 +1,13 @@
+indicator_id: RI_5F2_species_richness
+status: proposed
+priority: 5
+owner: SC
+outcome_area: Increase nature recovery
+indicator_summary: Species richness
+polarity: 1
+order_within_priority: 6
+suggested_visualisation: TBC — once Wildlife Index defined, line chart of index over
+  time with confidence interval band.
+data_availability: in development
+confidence_quality_rating: Medium
+notes: Work in progress on Wildlife Index

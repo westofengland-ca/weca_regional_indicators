@@ -1,0 +1,22 @@
+indicator_id: RI_6A1_child_poverty
+status: adopted
+priority: 6
+owner: MJ
+outcome_area: Improve life chances for children living in poverty
+indicator_summary: Children in low income families
+polarity: -1
+units: '%'
+unit_type: percent
+order_within_priority: 1
+numerator_description: Children in low income families (AHC)
+denominator_description: Total children
+data_source_name: End Child Poverty / HMRC
+frequency: Annual
+expected_next_release: March
+lag_months: 3
+suggested_visualisation: Line chart of % over time (downward = good) by LA. Include
+  England comparator. Highlight gap to least deprived.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: End Child Poverty - Local child poverty rates, After Housing Costs
+other: 'Yes'

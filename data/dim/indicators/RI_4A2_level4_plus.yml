@@ -1,0 +1,22 @@
+indicator_id: RI_4A2_level4_plus
+status: adopted
+priority: 4
+owner: MJ
+outcome_area: Improve educational outcomes and skills for life, further learning,
+  good work and progression. Focussing on priority growth sectors and target groups.
+indicator_summary: Proportion of residents (aged 16-64) qualified beyond A level
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 2
+numerator_description: Residents with Level 4+
+denominator_description: Residents aged 16-64
+data_source_name: APS (ONS)
+frequency: Annual
+expected_next_release: April
+lag_months: 4
+suggested_visualisation: Line chart of % over time with England comparator. Annotate
+  gap to national average.
+data_availability: available
+local_authority_mhclg: 'Yes'
+notes: 'Data source: APS (ONS)'

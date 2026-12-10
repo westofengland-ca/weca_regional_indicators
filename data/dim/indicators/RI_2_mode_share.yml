@@ -1,0 +1,40 @@
+indicator_id: RI_2_mode_share
+status: adopted
+priority: 2
+owner: HB
+outcome_area: All
+indicator_summary: Mode share for active travel and public transport (all trip purposes)
+indicator_definition: '% of trips per person per year travelled by active travel and
+  public transport'
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 10
+numerator_description: Average trips per person travelled by active travel and public
+  transport
+denominator_description: Average trips per person by all modes
+data_source_name: DfT National Travel Survey
+dataset_table_id: NTS0303aTrips_CA
+data_source_link: https://www.gov.uk/government/statistical-data-sets/national-travel-survey-combined-authority-estimates
+source_geography: MCA
+geographic_aggregation_method: Not applicable
+frequency: Biennial
+latest_available_period: 2023 to 2024
+expected_next_release: May to August (tbc)
+lag_months: 8
+breakdowns_required: purpose, mode
+comparators: Previous Years
+target_ambition: less than 45% of commuters travel by 2030 (excluding WfH)
+suggested_visualisation: Stacked bar chart (100%) showing mode share breakdown by
+  year. Highlight change in sustainable modes vs car.
+data_availability: available
+confidence_quality_rating: Medium
+known_limitations: Small sample size - lack of data from 2020 to 2022 due to small
+  sample sizes
+integrated_settlement: 'Yes'
+framework_alignment: DfT Local Transport Outcomes Framework
+notes: 'Data source: DfT National Travel Survey (NTS). Survey asks gender, age, purpose,
+  mode. GAP - Data may not be robust due to small sample size (alternatives to be
+  explored).'
+other: DfT Local Transport Outcomes Framework, DfT bus indicators; Western Gateway
+  Rail Strategy

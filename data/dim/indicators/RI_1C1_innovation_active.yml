@@ -1,0 +1,31 @@
+indicator_id: RI_1C1_innovation_active
+status: proposed
+priority: 1
+owner: SN
+outcome_area: Increase innovation and R&D in priority growth sectors
+indicator_summary: Proportion of 'innovation active companies'
+indicator_definition: A measure of the number of companies engaging in innovation-related
+  activities. These are businesses that introduced new products (goods or services),
+  improved products, and/or implemented a new business process.
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 12
+numerator_description: Innovation active companies
+denominator_description: Total companies surveyed
+data_source_name: UK Innovation Survey
+dataset_table_id: UK Innovation Survey
+data_source_link: https://www.gov.uk/government/collections/uk-innovation-survey
+source_geography: Other
+geographic_aggregation_method: Area-weighted
+frequency: Biennial
+latest_available_period: '2022'
+expected_next_release: May
+lag_months: 18
+comparators: Previous year
+suggested_visualisation: Bar chart (biennial data). Since infrequent, highlight latest
+  vs previous period with % point change label.
+data_availability: available
+confidence_quality_rating: Medium
+known_limitations: Sampled survey, so the data is as good as the sample.
+notes: 'Data source: UK Innovation Survey.  Published every 2 years'

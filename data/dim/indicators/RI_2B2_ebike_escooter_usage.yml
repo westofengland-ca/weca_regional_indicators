@@ -1,0 +1,19 @@
+indicator_id: RI_2B2_ebike_escooter_usage
+status: adopted
+priority: 2
+owner: HB
+outcome_area: Increase active travel journeys and satisfaction to increase mode share
+indicator_summary: E-bike hire and E-scooter hire usage
+indicator_definition: Number of ebike and e-scooter trips per year
+polarity: 1
+units: Trips
+unit_type: count
+order_within_priority: 6
+numerator_description: Total hire trips
+data_source_name: Local data
+frequency: Monthly
+lag_months: 1
+suggested_visualisation: Line chart of trips over time. Early-stage metric so highlight
+  growth trajectory. Bar chart if few data points.
+data_availability: available
+notes: 'Data source: Local data'

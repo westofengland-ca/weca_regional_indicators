@@ -1,0 +1,12 @@
+indicator_id: RI_2D1_satisfaction_xref
+status: proposed
+priority: 2
+owner: HB
+outcome_area: Easier to understand and navigate transport system which delivers value
+  for the customer
+indicator_summary: Satisfaction
+polarity: 1
+order_within_priority: 2
+suggested_visualisation: Cross-reference to other satisfaction indicators — no standalone
+  chart. Link to 2.A.2.
+notes: See other Regional Indicators above

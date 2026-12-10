@@ -1,0 +1,21 @@
+indicator_id: RI_3C3_rental_affordability
+status: adopted
+priority: 3
+owner: CJ
+outcome_area: Increase the availability and affordability of homes
+indicator_summary: Private monthly rental prices
+polarity: -1
+units: £
+unit_type: ratio
+order_within_priority: 6
+numerator_description: Average income
+denominator_description: Rental price
+data_source_name: ONS (requested)
+frequency: Annual
+expected_next_release: August
+lag_months: 6
+suggested_visualisation: Line chart of ratio over time with England comparator. Annotate
+  affordability threshold if defined.
+data_availability: in development
+known_limitations: CA level data not yet available
+notes: Do not have CA level data - has been requested from ONS

@@ -1,0 +1,12 @@
+indicator_id: RI_6D1_life_satisfaction
+status: proposed
+priority: 6
+owner: MJ
+outcome_area: Increase quality of life, health and wellbeing for children and families
+indicator_summary: Happiness and life satisfaction levels (TBC)
+polarity: 1
+order_within_priority: 12
+suggested_visualisation: TBC — gap indicator. Once survey launched, line chart of
+  score over time with national benchmark.
+data_availability: gap
+notes: GAP - Potential future WECA Quality of Life survey

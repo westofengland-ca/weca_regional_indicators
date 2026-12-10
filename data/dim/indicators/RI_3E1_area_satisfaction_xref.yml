@@ -1,0 +1,19 @@
+indicator_id: RI_3E1_area_satisfaction_xref
+status: adopted
+priority: 3
+owner: CJ
+outcome_area: Provide attractive places to live
+indicator_summary: Proportion of people who are satisfied with their local area as
+  a place to live
+polarity: 1
+units: '%'
+unit_type: percent
+order_within_priority: 10
+frequency: Annual
+expected_next_release: December
+lag_months: 9
+suggested_visualisation: Cross-reference to 1.E.3 — use same visualisation. Line chart
+  of % satisfied with England comparator.
+local_authority_mhclg: 'Yes'
+notes: Aligned with Priority 1
+other: duplicate?
