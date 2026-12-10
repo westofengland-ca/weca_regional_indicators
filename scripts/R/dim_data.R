@@ -54,12 +54,12 @@ get_dim_indicator <- function(dim_data_tbl, indicator_id) {
   row <- dim_data_tbl |> filter(indicator_id == .env$indicator_id)
   if (nrow(row) == 0L) {
     stop("No DIM row for indicator_id '", indicator_id,
-      "'. Check indicators-master.xlsx (and its `include` flag).",
+      "'. Check data/dim/indicators/", indicator_id, ".yml exists and its status is adopted.",
       call. = FALSE)
   }
   if (nrow(row) > 1L) {
     stop("Multiple DIM rows for indicator_id '", indicator_id,
-      "'. indicators-master.xlsx should have one row per indicator.",
+      "'. Each indicator should have exactly one DIM record.",
       call. = FALSE)
   }
   row
@@ -68,8 +68,8 @@ get_dim_indicator <- function(dim_data_tbl, indicator_id) {
 #' Stop if any row is missing `order_within_priority`
 #'
 #' Called after joining DIM data to FACT-backed indicators, so it only fires
-#' for indicators actually appearing in a summary table (not the whole master
-#' sheet, some rows of which may legitimately lack FACT data yet).
+#' for indicators actually appearing in a summary table (not every DIM record,
+#' some of which may legitimately lack FACT data yet).
 #'
 #' @param tbl A tibble with `indicator_id` and `order_within_priority` columns.
 #' @keywords internal
@@ -82,7 +82,7 @@ check_order_within_priority <- function(tbl) {
     stop(
       "`order_within_priority` is missing for indicator(s): ",
       paste(missing_order, collapse = ", "),
-      ". Set this in indicators-master.xlsx before rendering.",
+      ". Set it in each record under data/dim/indicators/ before rendering.",
       call. = FALSE
     )
   }

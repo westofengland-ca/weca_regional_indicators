@@ -53,6 +53,10 @@ There is zero automated validation of the FACT corpus between `build_fact()` tim
 - **Stale "_plot" artifact**: `data/fact/RI_2C2_pop_30min_employment_plot.csv` is an old plot-specific aggregation collated into every render; the current script writes `RI_2C2_pop_30min_employment`.
 - **53 indicator scripts vs 49 FACT files** — several scripts (e.g. `RI_4B4_neet_18_24`, `RI_4C1_skills_gaps`, `RI_6C1`, `RI_6D1–D3`) have no FACT output (work in progress), and nothing flags the mismatch either way.
 
+> **Done (2026-12-10):** implemented as `check_dim()` / `scripts/R/validate_dim.R`,
+> run in CI by the `validate-dim` workflow, against the DIM records in
+> `data/dim/indicators/` that replaced `indicators-master.xlsx`.
+
 Recommendation: add `scripts/R/check_consistency.R` run in CI that cross-references:
 
 - every `data/fact/*.csv` `indicator_id` resolves in `indicators-master.xlsx` (and its `include` flag is deliberate),

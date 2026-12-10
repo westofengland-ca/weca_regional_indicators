@@ -8,7 +8,9 @@ This directory contains all data files used in the West of England Regional Prio
 
 ```
 data/
-├── common_project_data/  # meta data about indicators (Committed to Git)
+├── dim/              # indicator metadata: one YAML record per indicator + schema (COMMITTED; see docs/dim-schema.md)
+├── fact/             # indicator observations, one CSV per indicator (COMMITTED)
+├── common_project_data/  # reference documents (Committed to Git)
 ├── raw/              # Original, unmodified data files (NOT committed to Git)
 ├── processed/        # Cleaned/transformed data ready for analysis (NOT committed to Git)
 └── examples/         # Small example datasets for templates (COMMITTED to Git)
