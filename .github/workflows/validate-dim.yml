@@ -1,12 +1,8 @@
 on:
+  # Every PR, unfiltered: validate-dim is a required status check on main,
+  # and a path-filtered required check never reports on PRs outside its
+  # paths, leaving them blocked on "Expected - waiting for status".
   pull_request:
-    paths:
-      - "data/dim/**"
-      - "data/fact/**"
-      - "scripts/R/dim_*.R"
-      - "scripts/R/validate_dim.R"
-      - "docs/dim-schema.md"
-      - ".github/workflows/validate-dim.yml"
   push:
     branches: main
     paths:
