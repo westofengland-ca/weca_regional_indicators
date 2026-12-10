@@ -11,7 +11,7 @@ execute:
 
 ## Context
 
-This chapter tracks regional indicators related to the West of England’s transport network. It includes indicators related to usage, satisfaction and connectivity. Indicators relating to carbon emissions can be found in chapter 6. 
+This chapter tracks regional indicators related to the West of England’s transport network. It includes indicators related to usage, satisfaction and connectivity. Indicators relating to carbon emissions can be found in chapter 6.
 
 These indicators will provide the context and framework for the next update of our [Joint Local Transport Plan](https://www.westofengland-ca.gov.uk/what-we-do/transport/joint-local-transport-plan/)
 
@@ -19,7 +19,7 @@ These indicators will provide the context and framework for the next update of o
 #| label: setup
 #| code-summary: "Load required packages"
 #| include: false
-#| 
+#|
 # Common packages are loaded in scripts/R/_common.R
 source(here::here("scripts", "R", "_common.R"))
 source(here::here("scripts", "R", "02-transport", "RI_2A1_bus_rail_trips.R"))
@@ -194,7 +194,7 @@ indicator_fact_tbl |>
 
 ### Overview
 
-Satisfaction with Value for Money can be influenced by the price paid for the ticket and the quality of service received in return. It may also be affected by general economic conditions and household income. 
+Satisfaction with Value for Money can be influenced by the price paid for the ticket and the quality of service received in return. It may also be affected by general economic conditions and household income.
 
 This is measured in surveys to fare-paying customers carried out by Transport Focus - it does not include people using concessionary passes.
 
@@ -264,7 +264,7 @@ RI_2B1_plot
 ```
 
 
-## Active Travel Satisfaction 
+## Active Travel Satisfaction
 
 ```{r}
 #| label: RI_2B3_active_travel_satisfaction_gt
@@ -285,7 +285,7 @@ indicator_fact_tbl |>
 ```
 ### Overview
 
-Active Travel satisfaction is an average of satisfaction with pavements and footpaths, and satisfaction with cycle routes and facilities. It is measured by the [NHT Public Satisfaction survey] (https://nhtnetwork.org/services/public-satisfaction-survey/). It is a measure of the general public's satisfaction rather than people who regularly walk or cycle. 
+Active Travel satisfaction is an average of satisfaction with pavements and footpaths, and satisfaction with cycle routes and facilities. It is measured by the [NHT Public Satisfaction survey](https://nhtnetwork.org/services/public-satisfaction-survey/). It is a measure of the general public's satisfaction rather than people who regularly walk or cycle.
 
 Satisfaction with cycle routes and facilities may be influenced by the quality of routes in general (safety, directness, coherence, attractiveness, comfort), cycle parking availability and quality, availability of information about routes, and other factors such as familiarity with cycling. The volume and speed of traffic is a major inluence: traffic-free routes are strongly preferred. Satisfaction with pavements and footpaths may be influenced by the quality of the routes in general, but this indicator may not fully reflect satisfaction with how easy or attractive the region is for walking as the survey does not ask about a wider range of factors such as shade, the presence of resting places (benches) or public toilets.
 
@@ -307,7 +307,7 @@ RI_2B3_plot
 
 ```
 
-## E-bike and E-scooter usage 
+## E-bike and E-scooter usage
 
 ```{r}
 #| label: RI_2B2_ebike_escooter_usage_gt
@@ -374,7 +374,7 @@ indicator_fact_tbl |>
 
 Public transport connectivity has been modelled using the Combined Authority's Connectivity Tool. It models journey times to key education, employment, health and retail amenities.
 
-Connectivity may change due to changes in public transport service timetables, new infrastructure or new facilities being built. Public transport services are more financially viable in areas with denser population, so these areas are more likely to see higher connectivity. Areas with a higher proportion of retired people (i.e. less people commuting to work or school), where people make less trips and are more likely to own cars may see reductions in connectivity. When facilities such as schools, hospitals or employers close down, connectivity is also likely to decline as alternative facilities are further away. It is often easier to increase patronage in areas of good connectivity by measures such as making public transport more affordable, extending service opening hours or improving journey planning information.  
+Connectivity may change due to changes in public transport service timetables, new infrastructure or new facilities being built. Public transport services are more financially viable in areas with denser population, so these areas are more likely to see higher connectivity. Areas with a higher proportion of retired people (i.e. less people commuting to work or school), where people make less trips and are more likely to own cars may see reductions in connectivity. When facilities such as schools, hospitals or employers close down, connectivity is also likely to decline as alternative facilities are further away. It is often easier to increase patronage in areas of good connectivity by measures such as making public transport more affordable, extending service opening hours or improving journey planning information.
 
 ```{r}
 #| label: RI_2C1_pt_connectivity_score_plot
@@ -418,7 +418,7 @@ indicator_fact_tbl |>
 
 ### Overview
 
-Transport connectivity has been modelled using the Combined Authority's Connectivity Tool to employment sites with over 5000 employees. This metric is influenced by population density and the provision of public transport and active travel networks. 
+Transport connectivity has been modelled using the Combined Authority's Connectivity Tool to employment sites with over 5000 employees. This metric is influenced by population density and the provision of public transport and active travel networks.
 
 When people make choices about their transport, journey time reliability is often more important than small improvements to journey time. Congestion is a key factor that increases journey times and reduces reliability.
 
@@ -466,7 +466,7 @@ indicator_fact_tbl |>
 
 This indicator shows an estimate of how many trips the average person makes each year by each mode of transport. It is based on National Travel Survey data, and each data point combines two years of data, as the sample sizes would be too small if we considered each year's data individually. We are exploring different ways of understanding mode share using alternative data sources.
 
-Higher public transport and active travel mode share is likely to mean reduced carbon emissions, improved health outcomes, reduced congestion, and a more pleasant place to live. 
+Higher public transport and active travel mode share is likely to mean reduced carbon emissions, improved health outcomes, reduced congestion, and a more pleasant place to live.
 
 While mode share does not always correlate exactly with total trip numbers/mileage for a number of reasons, traffic count data and active travel participation data do not show a rise in walking or a large fall in car usage, which casts doubt on the NTS data reliability for 2023 and 2024.
 
