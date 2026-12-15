@@ -1,0 +1,51 @@
+Type: project
+Package: wecaregionalindicators
+Title: West of England Regional Priorities Report
+Version: 0.0.1
+Description: Not an installable package. This file declares the R packages the
+    report needs, and renv (snapshot type "explicit") locks only these and
+    their dependencies. Imports: everything used by the code, plus plotly,
+    which is kept so charts can be made interactive. Suggests: personal editor
+    and AI tooling, which is never locked. See docs/r-packages.md.
+Depends:
+    R (>= 4.5.0)
+Imports:
+    AzureAuth,
+    AzureStor,
+    dplyr,
+    fingertipsR,
+    fs,
+    ggplot2,
+    glue,
+    gt,
+    here,
+    httr2,
+    janitor,
+    jsonlite,
+    jsonvalidate,
+    knitr,
+    lubridate,
+    nomisdata,
+    plotly,
+    processx,
+    purrr,
+    ragg,
+    readODS,
+    readr,
+    readxl,
+    renv,
+    rmarkdown,
+    scales,
+    systemfonts,
+    testthat,
+    tibble,
+    tidyr,
+    tidyverse,
+    tidyxl,
+    withr,
+    yaml
+Suggests:
+    btw,
+    httpgd,
+    languageserver
+Encoding: UTF-8

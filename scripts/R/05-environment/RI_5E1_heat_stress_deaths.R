@@ -24,7 +24,7 @@ get_deaths <- function(path, sheet = "Table_3", skip = 3) {
     filter(str_starts(local_resilience_forum_area, "Avon")) |>
     pull(heat_associated_deaths_per_million_population)
 
-  the_year <- str_extract(path, "[0-9]{4}") |>
+  the_year <- str_extract(basename(path), "[0-9]{4}") |>
     as.integer()
   period_start <- as.Date(glue("{the_year}-01-01"))
   period_end <- as.Date(glue("{the_year}-12-31"))

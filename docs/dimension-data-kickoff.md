@@ -235,8 +235,7 @@ Challenge my assumptions on each of these. Don't default.
 
 - Windows dev machines: always specify UTF-8 explicitly, and use `here::here()`
   for paths in R.
-- `renv` is surgical: add packages with `renv::record()`, never take a full
-  snapshot.
+- Add R packages through `DESCRIPTION`, as described in `docs/r-packages.md`.
 - Don't commit `data/raw/` or the `~$` Excel lock files.
 - British English throughout.
 - Read `CLAUDE.md` and `docs/agents/*.md` before starting.

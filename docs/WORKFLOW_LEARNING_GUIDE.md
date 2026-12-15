@@ -126,7 +126,7 @@ If these appear in `git status`, do not `git add` them:
 
 | File | Why |
 |---------------------------------------|---------------------------------|
-| `renv.lock`, `renv/activate.R` | Shared R environment — only the project lead changes these |
+| `DESCRIPTION`, `renv.lock`, `renv/activate.R` | Shared R environment — only the project lead changes these |
 | `weca_regional_indicators.Rproj` | IDE file, differs per machine |
 | `data/raw/*` | Raw data — gitignored, should never appear |
 | Personal files (`simon.R`, `simon.qmd`) | Keep these local |
