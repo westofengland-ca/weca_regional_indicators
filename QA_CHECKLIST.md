@@ -38,7 +38,7 @@ Use this checklist to review indicators before they are published. This ensures 
   - No syntax errors
 
 - [ ] **Dependencies are available**
-  - All required R packages listed in `renv.lock` (after `renv::snapshot()`)
+  - All required R packages listed in `DESCRIPTION` and `renv.lock` (see `docs/r-packages.md`)
   - All required Python packages listed in `pyproject.toml`
   - No hardcoded package installations in code chunks
 
@@ -304,7 +304,7 @@ Use this checklist to review indicators before they are published. This ensures 
   - Script has comments explaining steps
 
 - [ ] **Package versions are recorded**
-  - R: `renv::snapshot()` run after adding packages
+  - R: new packages agreed with the project lead, who updates `DESCRIPTION` and `renv.lock`
   - Python: packages listed in `pyproject.toml`
 
 - [ ] **Randomness is controlled**

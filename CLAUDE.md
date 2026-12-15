@@ -56,6 +56,8 @@ The report uses code folding to keep output clean:
 
 `.Renviron` sets `RENV_CONFIG_SYNCHRONIZED_CHECK=FALSE` to skip the per-startup lock-file sync (saves ~1.4 s). Run `renv::status()` manually when needed.
 
+**Package management** (full detail in [`docs/r-packages.md`](docs/r-packages.md)): `DESCRIPTION` declares what the project needs and `renv` snapshots in `explicit` mode, so only `Imports` and their dependencies are locked. A package used in code but missing from `Imports` will not reach CI or colleagues. `plotly` is declared deliberately, though unused, to keep interactive charts possible. Editor and AI tools (`languageserver`, `httpgd`, `btw`) sit in `Suggests` and are never locked. The repository URL is a dated Posit snapshot, set in both `.Rprofile` and `renv.lock`; change them together.
+
 ## FACT Table Workflow
 
 The shared data contract for indicator observations. Each analyst writes their indicator's data to `data/fact/{indicator_id}.csv`; the report collates them at render time.

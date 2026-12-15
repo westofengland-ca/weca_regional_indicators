@@ -11,7 +11,7 @@ Install the following before you start. Tick each one off before moving on.
 | Tool | Purpose | Download |
 |------|---------|----------|
 | **Git** | Version control | <https://git-scm.com/download/win> |
-| **R 4.5+** | Analysis language | <https://cran.r-project.org/> |
+| **R 4.5.x** (not 4.6) | Analysis language | <https://cran.r-project.org/bin/windows/base/old/> |
 | **Quarto** | Report rendering | <https://quarto.org/docs/get-started/> |
 | **Positron** (recommended) | IDE | <https://positron.posit.co/> |
 | **GitHub account** | To submit your work | <https://github.com> |
@@ -80,7 +80,7 @@ Open the project in Positron (or RStudio) by opening the `weca_regional_indicato
 renv::restore()
 ```
 
-This installs exactly the right versions of all R packages. It may take a few minutes the first time.
+This installs exactly the right versions of all R packages. It may take a few minutes the first time. Don't run `renv::init()` or `renv::snapshot()`: the project lead maintains the lockfile. See [docs/r-packages.md](../../docs/r-packages.md).
 
 ### 2.2 Install the pre-commit hook
 

@@ -13,7 +13,7 @@ Before you begin, install the following software:
 | Tool | Purpose | Download Link |
 |------|---------|---------------|
 | **Positron** | IDE for R | [https://github.com/posit-dev/positron/releases](https://github.com/posit-dev/positron/releases) |
-| **R** (≥4.3) | Statistical computing | [https://cran.r-project.org/](https://cran.r-project.org/) |
+| **R 4.5.x** (not 4.6) | Statistical computing | [https://cran.r-project.org/bin/windows/base/old/](https://cran.r-project.org/bin/windows/base/old/) |
 | **Quarto** (≥1.4) | Document rendering | [https://quarto.org/docs/get-started/](https://quarto.org/docs/get-started/) |
 | **Git** | Version control | [https://git-scm.com/downloads](https://git-scm.com/downloads) |
 
@@ -69,16 +69,22 @@ The project uses pre-commit hooks to prevent accidental commits of secrets (API 
 Open **Positron** and run in the R console:
 
 ```r
-# Initialize renv for this project (first time only)
-renv::init()
-# Then option 1
+# Install the project's packages (first time, and whenever renv.lock changes)
+renv::restore()
 
 # Confirm installation
 renv::status()
-
-# Save the package state
-renv::snapshot()
 ```
+
+Do not run `renv::init()` or `renv::snapshot()`. The project is already set up, and the project lead maintains `renv.lock`. You should not need Rtools.
+
+**If you use VS Code or Claude Code**, also install the editor tools. They are deliberately not in the lockfile:
+
+```r
+renv::install(c("languageserver", "httpgd", "btw"))
+```
+
+See [docs/r-packages.md](docs/r-packages.md) for how packages are managed and how to ask for a new one.
 
 **Using `here()` for robust file paths:**
 
@@ -91,8 +97,6 @@ data <- read_csv(here::here("data", "raw", "myfile.csv"))
 # Source scripts with here()
 source(here::here("scripts", "R", "helpers.R"))
 ```
-
-**Edit `.Rprofile`:** Uncomment the line `source("renv/activate.R")` to auto-activate renv.
 
 ---
 
@@ -338,18 +342,16 @@ If the hook blocks a commit incorrectly:
 ```r
 # Restore packages from lockfile
 renv::restore()
-
-# If that fails, rebuild
-renv::rebuild()
 ```
 
 **Q: Package installation fails**
 
-```r
-# Clear cache and retry
-renv::purge()
-install.packages("package-name")
-```
+1. Check `R.version.string` says 4.5.x. Other R versions are not supported.
+2. Check `getOption("repos")` shows a dated `packagemanager.posit.co` URL. If not, pull the latest `main` and restart R.
+3. Close other R sessions (they lock package files on Windows), restart R and run `renv::restore()` again.
+4. If `fingertipsR` is the one failing, the cause is usually access to GitHub, because it is the only package not installed from the Posit repository.
+
+If it still fails, send the project lead the full error message. Don't work around it with `install.packages()`.
 
 ### Quarto Issues
 

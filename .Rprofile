@@ -55,38 +55,13 @@ if (interactive() && Sys.getenv("RSTUDIO") == "") {
 }
 
 # ============================================================================
-# RENV SETUP (Currently Commented Out)
-# ============================================================================
-#
-# Uncomment the line below AFTER you have initialized renv:
-#
-# Step 1: Install renv if you haven't already
-#   install.packages("renv")
-#
-# Step 2: Initialize renv for this project (run once)
-#   renv::init()
-#
-# Step 3: Uncomment the activation line below
-#
-# Step 4: Install required packages
-#   install.packages(c("ggplot2", "dplyr", "readr", "tidyr", "knitr"))
-#
-# Step 5: Save the package state
-#   renv::snapshot()
-#
-# After initialization, other team members can restore your exact environment:
-#   renv::restore()
-#
-# ============================================================================
-# (renv activated at top of file)
-
-# ============================================================================
 # PROJECT SETTINGS
 # ============================================================================
 
-# Set CRAN mirror (UK mirror for faster package downloads)
-options(repos = c(CRAN = "https://packagemanager.posit.co/cran/latest"))
-# options(repos = c(CRAN = "https://cran.rstudio.com/"))
+# Dated Posit snapshot, so the versions in renv.lock are always available as
+# Windows binaries. Keep in step with the repository URL in renv.lock; see
+# docs/r-packages.md before changing it.
+options(repos = c(CRAN = "https://packagemanager.posit.co/cran/2026-12-10"))
 
 # Increase width for better console output
 options(width = 120)
