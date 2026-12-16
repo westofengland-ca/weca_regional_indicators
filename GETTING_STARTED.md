@@ -81,7 +81,7 @@ Do not run `renv::init()` or `renv::snapshot()`. The project is already set up, 
 **If you use VS Code or Claude Code**, also install the editor tools. They are deliberately not in the lockfile:
 
 ```r
-renv::install(c("languageserver", "httpgd", "btw"))
+renv::install(c("languageserver", "httpgd"))
 ```
 
 See [docs/r-packages.md](docs/r-packages.md) for how packages are managed and how to ask for a new one.

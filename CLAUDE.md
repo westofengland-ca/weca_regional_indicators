@@ -54,7 +54,7 @@ Everything lives at the repository root. Chapter directories under `chapters/` h
 
 `.Renviron` sets `RENV_CONFIG_SYNCHRONIZED_CHECK=FALSE` to skip the per-startup lock-file sync (saves ~1.4 s). Run `renv::status()` manually when needed.
 
-**Package management** (full detail in [`docs/r-packages.md`](docs/r-packages.md)): `DESCRIPTION` declares what the project needs and `renv` snapshots in `explicit` mode, so only `Imports` and their dependencies are locked. A package used in code but missing from `Imports` will not reach CI or colleagues. `plotly` is declared deliberately, though unused, to keep interactive charts possible. Editor and AI tools (`languageserver`, `httpgd`, `btw`) sit in `Suggests` and are never locked. The repository URL is a dated Posit snapshot, set in both `.Rprofile` and `renv.lock`; change them together.
+**Package management** (full detail in [`docs/r-packages.md`](docs/r-packages.md)): `DESCRIPTION` declares what the project needs and `renv` snapshots in `explicit` mode, so only `Imports` and their dependencies are locked. A package used in code but missing from `Imports` will not reach CI or colleagues. `plotly` is declared deliberately, though unused, to keep interactive charts possible. Editor tools (`languageserver`, `httpgd`) sit in `Suggests` and are never locked. The repository URL is a dated Posit snapshot, set in both `.Rprofile` and `renv.lock`; change them together.
 
 ## FACT Table Workflow
 
@@ -146,17 +146,6 @@ Set a size locally only where a layer must deviate — a lightweight reference l
 ## Raw Data
 
 Raw chapter data (`data/raw/`) is not committed. Syncing it from a central Azure Blob container is planned but not live, so don't run `scripts/R/sync_raw_data.R` or use the `sync-raw-data` skill yet. If a chapter's raw data is missing, ask its author.
-
-## R Documentation (btw MCP)
-
-An MCP server for the `btw` R package is available. Use it when writing or reviewing R code in chapters:
-
-- **`mcp__r-btw__btw_tool_docs_help_page`** — fetch full help pages (usage, arguments, examples) for any R function
-- **`mcp__r-btw__btw_tool_docs_available_vignettes`** / **`btw_tool_docs_vignette`** — list and read package vignettes
-- **`mcp__r-btw__btw_tool_docs_package_help_topics`** — list all topics in a package
-- **`mcp__r-btw__list_r_sessions`** — inspect active R sessions (requires `mcptools::mcp_session()` running in R)
-
-Use these tools instead of guessing R function signatures. Particularly valuable for ggplot2, dplyr, tidyr, and other tidyverse packages used in chapters.
 
 ## Presentation Deck
 
