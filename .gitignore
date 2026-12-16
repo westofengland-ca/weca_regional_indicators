@@ -169,6 +169,7 @@ __marimo__/
 
 data/raw/*
 data/processed/*
+data/export/
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/examples/*.csv
