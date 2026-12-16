@@ -7,15 +7,16 @@
 TARGET_DIR="${1:-.}"
 MODE="${2:-full}"
 FOUND_SECRET=0
+SCAN_ERROR=0
 
 EXCLUDE_PATTERNS="node_modules|\.git|\.exe|\.pyc|\.png|\.jpg|\.svg|\.ico|\.lock|package-lock\.json"
-INCLUDE_EXTENSIONS="py|ipynb|md|json|js|ts|jsx|tsx|cpp|txt|yml|yaml|sh|bash|toml|env\.example|env\.template"
+INCLUDE_EXTENSIONS="py|r|R|Rmd|qmd|ipynb|md|json|js|ts|jsx|tsx|cpp|txt|yml|yaml|sh|bash|toml|env\.example|env\.template"
 
 # Known secret formats
-PATTERN_REGEX="(sk-proj-[a-zA-Z0-9_-]{20,}|sk-[a-zA-Z0-9]{20,}|ghp_[a-zA-Z0-9]{36,}|github_pat_[a-zA-Z0-9_]{82}|AKIA[0-9A-Z]{16}|xox[baprs]-[a-zA-Z0-9-]{10,})"
+PATTERN_REGEX="(sk-proj-[a-zA-Z0-9_-]{20,}|sk-[a-zA-Z0-9]{20,}|gh[pousr]_[a-zA-Z0-9]{36,}|github_pat_[a-zA-Z0-9_]{82}|AKIA[0-9A-Z]{16}|xox[baprs]-[a-zA-Z0-9-]{10,})"
 
 # Variable assignments containing secrets
-VAR_REGEX="(api_?key|secret|token|password|auth(?!or)|pwd|credential)(_?[a-z]+)?\s*[:=]\s*(['\"][^'\"]{8,}['\"]|[a-zA-Z0-9_-]{20,})"
+VAR_REGEX="((api_?key|secret|token|password|pwd|credential)(_?[a-z]+)?|auth(_?(key|token|secret|pass|password|code|header))?)\s*(<-|[:=])\s*(['\"][^'\"]{8,}['\"]|[a-zA-Z0-9_-]{20,}([^a-zA-Z0-9_(-]|$))"
 
 echo "--- Security Scan ---"
 echo "Target: $TARGET_DIR | Mode: $MODE"
@@ -53,8 +54,11 @@ else
     while IFS= read -r file; do
         [[ ! -f "$file" ]] && continue
 
-        P_MATCHES=$(grep -Ein "$PATTERN_REGEX" "$file" 2>/dev/null)
-        V_MATCHES=$(grep -Ein "$VAR_REGEX" "$file" 2>/dev/null | grep -viE "(example|sample|test|dummy|placeholder|your_|<|>|\*\*\*)")
+        P_MATCHES=$(grep -Ein -e "$PATTERN_REGEX" -- "$file")
+        [[ $? -gt 1 ]] && SCAN_ERROR=1
+        V_RAW=$(grep -Ein -e "$VAR_REGEX" -- "$file")
+        [[ $? -gt 1 ]] && SCAN_ERROR=1
+        V_MATCHES=$(echo "$V_RAW" | grep -viE "(example|sample|test|dummy|placeholder|your_|<[a-z][^>]*>|\*\*\*)")
 
         if [[ -n "$P_MATCHES" || -n "$V_MATCHES" ]]; then
             FOUND_SECRET=1
@@ -77,6 +81,10 @@ echo "--- Scan Finished ---"
 if [ "$FOUND_SECRET" -eq 1 ]; then
     echo "FAIL - Secrets detected. Commit blocked." >&2
     echo "  Move secrets to environment variables or .env files (gitignored)." >&2
+    exit 2
+elif [ "$SCAN_ERROR" -eq 1 ]; then
+    # A search that errored has not checked the file, so it must not pass
+    echo "FAIL - The secret search itself failed (errors above). Files may not have been checked." >&2
     exit 2
 else
     echo "PASS - No secrets detected."

@@ -12,7 +12,7 @@ This repository (`weca_regional_indicators`) contains the West of England Combin
 
 ### Repository Structure
 
-Everything lives at the repository root (no nested `projects/` directory). Chapter directories under `chapters/` hold one per analyst/priority; shared data lives under `data/` (`raw/` and `processed/` are gitignored, `fact/` and `examples/` are committed); shared R code lives under `scripts/R/` (see [FACT Table Workflow](#fact-table-workflow) and [Chapter Setup](#chapter-setup) below for what each script provides).
+Everything lives at the repository root. Chapter directories under `chapters/` hold one per analyst/priority; shared data lives under `data/` (`raw/` and `processed/` are gitignored, `fact/` and `examples/` are committed); shared R code lives under `scripts/R/` (see [FACT Table Workflow](#fact-table-workflow) and [Chapter Setup](#chapter-setup) below for what each script provides).
 
 ### Quarto Report
 
@@ -29,16 +29,14 @@ Everything lives at the repository root (no nested `projects/` directory). Chapt
 
 1. Create directory: `chapters/XX-topic-name/`
 2. Add `index.qmd` file with Quarto frontmatter
-3. Update `_quarto.yml` to include the chapter in sidebar navigation
-4. Use `freeze: auto` to prevent re-rendering other chapters during development
+3. Add `chapters/XX-topic-name/index.qmd` to `book.chapters` in `_quarto.yml` (`freeze: auto` is already set there for every chapter)
 
 ### Code Display Settings
 
-The report uses code folding to keep output clean:
+`_quarto.yml` sets these for the whole report, so chapters don't need to repeat them:
 
-- `code-fold: true` - Code is hidden by default
-- `code-summary: "Show code"` - Toggle to reveal code blocks
-- Set chunk options `message: false` and `warning: false` in code blocks
+- `echo: false` and `code-fold: false` - readers see output, not code
+- `message: false` and `warning: false` - suppressed in every chunk
 
 ## Quarto Execution Model
 
@@ -56,7 +54,7 @@ The report uses code folding to keep output clean:
 
 `.Renviron` sets `RENV_CONFIG_SYNCHRONIZED_CHECK=FALSE` to skip the per-startup lock-file sync (saves ~1.4 s). Run `renv::status()` manually when needed.
 
-**Package management** (full detail in [`docs/r-packages.md`](docs/r-packages.md)): `DESCRIPTION` declares what the project needs and `renv` snapshots in `explicit` mode, so only `Imports` and their dependencies are locked. A package used in code but missing from `Imports` will not reach CI or colleagues. `plotly` is declared deliberately, though unused, to keep interactive charts possible. Editor and AI tools (`languageserver`, `httpgd`, `btw`) sit in `Suggests` and are never locked. The repository URL is a dated Posit snapshot, set in both `.Rprofile` and `renv.lock`; change them together.
+**Package management** (full detail in [`docs/r-packages.md`](docs/r-packages.md)): `DESCRIPTION` declares what the project needs and `renv` snapshots in `explicit` mode, so only `Imports` and their dependencies are locked. A package used in code but missing from `Imports` will not reach CI or colleagues. `plotly` is declared deliberately, though unused, to keep interactive charts possible. Editor tools (`languageserver`, `httpgd`) sit in `Suggests` and are never locked. The repository URL is a dated Posit snapshot, set in both `.Rprofile` and `renv.lock`; change them together.
 
 ## FACT Table Workflow
 
@@ -145,20 +143,9 @@ Each chapter directory also carries a `README.md` documenting its indicator tabl
 
 Set a size locally only where a layer must deviate — a lightweight reference line, for instance, needs `geom_hline(linewidth = 0.5)`, because otherwise it inherits the data-line weight and competes with it. An explicit argument always wins over the theme.
 
-## Azure Blob Raw Data Sync
+## Raw Data
 
-Raw chapter data (`data/raw/`) is not committed — it's synced from the central Azure Blob container. See the `sync-raw-data` skill for the commands and auth flow.
-
-## R Documentation (btw MCP)
-
-An MCP server for the `btw` R package is available. Use it when writing or reviewing R code in chapters:
-
-- **`mcp__r-btw__btw_tool_docs_help_page`** — fetch full help pages (usage, arguments, examples) for any R function
-- **`mcp__r-btw__btw_tool_docs_available_vignettes`** / **`btw_tool_docs_vignette`** — list and read package vignettes
-- **`mcp__r-btw__btw_tool_docs_package_help_topics`** — list all topics in a package
-- **`mcp__r-btw__list_r_sessions`** — inspect active R sessions (requires `mcptools::mcp_session()` running in R)
-
-Use these tools instead of guessing R function signatures. Particularly valuable for ggplot2, dplyr, tidyr, and other tidyverse packages used in chapters.
+Raw chapter data (`data/raw/`) is not committed. Syncing it from a central Azure Blob container is planned but not live, so don't run `scripts/R/sync_raw_data.R` or use the `sync-raw-data` skill yet. If a chapter's raw data is missing, ask its author.
 
 ## Presentation Deck
 
@@ -181,7 +168,7 @@ cd presentation && quarto render      # writes presentation/_output/
 - **`build`** — renders the book, then the presentation deck, copies the deck into `_output/presentation`, and uploads `_output/` as a Pages artefact (`actions/upload-pages-artifact`).
 - **`deploy`** — publishes that artefact with `actions/deploy-pages`.
 
-Pages is configured under Settings → Pages → Source: **GitHub Actions** (not the legacy "Deploy from a branch" build). The `gh-pages` branch is no longer written to and isn't part of the deploy path — it's dormant, kept around from the pre-migration setup rather than deleted outright.
+Pages is configured under Settings → Pages → Source: **GitHub Actions**. The `gh-pages` branch is unused.
 
 **Setup (run once per clone):**
 

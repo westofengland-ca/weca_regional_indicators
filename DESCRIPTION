@@ -45,7 +45,6 @@ Imports:
     withr,
     yaml
 Suggests:
-    btw,
     httpgd,
     languageserver
 Encoding: UTF-8

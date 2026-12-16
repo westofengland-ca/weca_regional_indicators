@@ -20,12 +20,12 @@ renv::restore()
 
 Run it again whenever `renv.lock` changes. Don't run `renv::init()` or `renv::snapshot()`. If you need a new package, ask the project lead.
 
-### Editor and AI tools
+### Editor tools
 
-VS Code needs `languageserver` and `httpgd`; the `btw` MCP server in `.mcp.json` needs `btw`. They are listed under `Suggests`, so they are never locked. Install them yourself:
+VS Code needs `languageserver` and `httpgd`. They are listed under `Suggests`, so they are never locked. Install them yourself:
 
 ```r
-renv::install(c("languageserver", "httpgd", "btw"))
+renv::install(c("languageserver", "httpgd"))
 ```
 
 `renv::restore(clean = TRUE)` removes them again; plain `renv::restore()` does not.
