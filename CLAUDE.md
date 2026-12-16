@@ -124,6 +124,7 @@ Each indicator's descriptive metadata is one YAML file, `data/dim/indicators/{in
 - **Checking:** `Rscript scripts/R/validate_dim.R` runs `check_dim()` (schema, cross-record and FACT integrity rules) and exits 1 on errors. The `validate-dim` workflow runs it on PRs; `load_dim()` runs it on every render and stops on errors.
 - **After a DIM edit**, re-render the affected chapters and `index.qmd` and commit `_freeze/`: CI publishes from the freeze cache.
 - **Exports:** `Rscript scripts/R/run_export_views.R [out_dir]` writes `indicators_long.csv` and `indicators_latest.csv`; the publish workflow serves them at `<site>/data/`.
+- **Full tables:** `Rscript scripts/R/run_export_tables.R [out_dir]` writes `fact.csv` (every observation) and `dim.csv` (every record and schema field, all statuses) to the gitignored `data/export/`, then verifies both against the sources and exits 1 on any mismatch. They join on `indicator_id`.
 
 **Tests:** `Rscript tests/run_tests.R` (testthat; fixtures built in temp dirs by `tests/testthat/helper-dim.R`).
 

@@ -11,6 +11,7 @@ data/
 ├── dim/              # indicator metadata: one YAML record per indicator + schema (COMMITTED; see docs/dim-schema.md)
 ├── fact/             # indicator observations, one CSV per indicator (COMMITTED)
 ├── common_project_data/  # reference documents (Committed to Git)
+├── export/           # full fact.csv and dim.csv, from scripts/R/run_export_tables.R (NOT committed to Git)
 ├── raw/              # Original, unmodified data files (NOT committed to Git)
 ├── processed/        # Cleaned/transformed data ready for analysis (NOT committed to Git)
 └── examples/         # Small example datasets for templates (COMMITTED to Git)
